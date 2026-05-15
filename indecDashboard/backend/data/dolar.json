@@ -1,0 +1,5083 @@
+{
+  "meta": {
+    "fuente": "Banco Central de la República Argentina (BCRA) — API v4.0",
+    "endpoint": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias",
+    "nota": "API v2.0 deprecada el 01/06/2025. Migrado a v4.0.",
+    "variables": {
+      "oficial_minorista": "Tipo de cambio minorista ($/USD) — Variable 4",
+      "oficial_mayorista": "Tipo de cambio mayorista ($/USD) — Variable 5"
+    },
+    "ultima_actualizacion": "2026-05-15 02:30",
+    "registros": 724
+  },
+  "data": [
+    {
+      "fecha": "2023-05-17",
+      "oficial_minorista": 242.65,
+      "oficial_mayorista": 231.65,
+      "var_diaria_pct": NaN,
+      "brecha_pct": 4.75
+    },
+    {
+      "fecha": "2023-05-18",
+      "oficial_minorista": 243.02,
+      "oficial_mayorista": 232.24,
+      "var_diaria_pct": 0.15,
+      "brecha_pct": 4.64
+    },
+    {
+      "fecha": "2023-05-19",
+      "oficial_minorista": 243.59,
+      "oficial_mayorista": 232.74,
+      "var_diaria_pct": 0.23,
+      "brecha_pct": 4.66
+    },
+    {
+      "fecha": "2023-05-22",
+      "oficial_minorista": 245.02,
+      "oficial_mayorista": 234.41,
+      "var_diaria_pct": 0.59,
+      "brecha_pct": 4.53
+    },
+    {
+      "fecha": "2023-05-23",
+      "oficial_minorista": 245.53,
+      "oficial_mayorista": 234.92,
+      "var_diaria_pct": 0.21,
+      "brecha_pct": 4.52
+    },
+    {
+      "fecha": "2023-05-24",
+      "oficial_minorista": 246.59,
+      "oficial_mayorista": 235.63,
+      "var_diaria_pct": 0.43,
+      "brecha_pct": 4.65
+    },
+    {
+      "fecha": "2023-05-29",
+      "oficial_minorista": 248.68,
+      "oficial_mayorista": 238.26,
+      "var_diaria_pct": 0.85,
+      "brecha_pct": 4.37
+    },
+    {
+      "fecha": "2023-05-30",
+      "oficial_minorista": 249.79,
+      "oficial_mayorista": 238.79,
+      "var_diaria_pct": 0.45,
+      "brecha_pct": 4.61
+    },
+    {
+      "fecha": "2023-05-31",
+      "oficial_minorista": 250.37,
+      "oficial_mayorista": 239.32,
+      "var_diaria_pct": 0.23,
+      "brecha_pct": 4.62
+    },
+    {
+      "fecha": "2023-06-01",
+      "oficial_minorista": 251.44,
+      "oficial_mayorista": 240.07,
+      "var_diaria_pct": 0.43,
+      "brecha_pct": 4.74
+    },
+    {
+      "fecha": "2023-06-02",
+      "oficial_minorista": 252.0,
+      "oficial_mayorista": 240.74,
+      "var_diaria_pct": 0.22,
+      "brecha_pct": 4.68
+    },
+    {
+      "fecha": "2023-06-05",
+      "oficial_minorista": 253.83,
+      "oficial_mayorista": 242.55,
+      "var_diaria_pct": 0.73,
+      "brecha_pct": 4.65
+    },
+    {
+      "fecha": "2023-06-06",
+      "oficial_minorista": 254.7,
+      "oficial_mayorista": 243.18,
+      "var_diaria_pct": 0.34,
+      "brecha_pct": 4.74
+    },
+    {
+      "fecha": "2023-06-07",
+      "oficial_minorista": 255.36,
+      "oficial_mayorista": 243.81,
+      "var_diaria_pct": 0.26,
+      "brecha_pct": 4.74
+    },
+    {
+      "fecha": "2023-06-08",
+      "oficial_minorista": 256.09,
+      "oficial_mayorista": 244.33,
+      "var_diaria_pct": 0.29,
+      "brecha_pct": 4.81
+    },
+    {
+      "fecha": "2023-06-09",
+      "oficial_minorista": 257.33,
+      "oficial_mayorista": 244.97,
+      "var_diaria_pct": 0.48,
+      "brecha_pct": 5.05
+    },
+    {
+      "fecha": "2023-06-12",
+      "oficial_minorista": 258.52,
+      "oficial_mayorista": 246.78,
+      "var_diaria_pct": 0.46,
+      "brecha_pct": 4.76
+    },
+    {
+      "fecha": "2023-06-13",
+      "oficial_minorista": 259.13,
+      "oficial_mayorista": 247.29,
+      "var_diaria_pct": 0.24,
+      "brecha_pct": 4.79
+    },
+    {
+      "fecha": "2023-06-14",
+      "oficial_minorista": 259.85,
+      "oficial_mayorista": 247.8,
+      "var_diaria_pct": 0.28,
+      "brecha_pct": 4.86
+    },
+    {
+      "fecha": "2023-06-15",
+      "oficial_minorista": 260.92,
+      "oficial_mayorista": 248.58,
+      "var_diaria_pct": 0.41,
+      "brecha_pct": 4.96
+    },
+    {
+      "fecha": "2023-06-16",
+      "oficial_minorista": 261.59,
+      "oficial_mayorista": 249.16,
+      "var_diaria_pct": 0.26,
+      "brecha_pct": 4.99
+    },
+    {
+      "fecha": "2023-06-21",
+      "oficial_minorista": 264.45,
+      "oficial_mayorista": 252.01,
+      "var_diaria_pct": 1.09,
+      "brecha_pct": 4.94
+    },
+    {
+      "fecha": "2023-06-22",
+      "oficial_minorista": 265.31,
+      "oficial_mayorista": 252.51,
+      "var_diaria_pct": 0.33,
+      "brecha_pct": 5.07
+    },
+    {
+      "fecha": "2023-06-23",
+      "oficial_minorista": 265.95,
+      "oficial_mayorista": 252.99,
+      "var_diaria_pct": 0.24,
+      "brecha_pct": 5.12
+    },
+    {
+      "fecha": "2023-06-26",
+      "oficial_minorista": 267.22,
+      "oficial_mayorista": 254.54,
+      "var_diaria_pct": 0.48,
+      "brecha_pct": 4.98
+    },
+    {
+      "fecha": "2023-06-27",
+      "oficial_minorista": 268.09,
+      "oficial_mayorista": 255.17,
+      "var_diaria_pct": 0.33,
+      "brecha_pct": 5.06
+    },
+    {
+      "fecha": "2023-06-28",
+      "oficial_minorista": 267.88,
+      "oficial_mayorista": 255.84,
+      "var_diaria_pct": -0.08,
+      "brecha_pct": 4.71
+    },
+    {
+      "fecha": "2023-06-29",
+      "oficial_minorista": 269.24,
+      "oficial_mayorista": 256.24,
+      "var_diaria_pct": 0.51,
+      "brecha_pct": 5.07
+    },
+    {
+      "fecha": "2023-06-30",
+      "oficial_minorista": 270.16,
+      "oficial_mayorista": 256.68,
+      "var_diaria_pct": 0.34,
+      "brecha_pct": 5.25
+    },
+    {
+      "fecha": "2023-07-03",
+      "oficial_minorista": 271.55,
+      "oficial_mayorista": 257.98,
+      "var_diaria_pct": 0.51,
+      "brecha_pct": 5.26
+    },
+    {
+      "fecha": "2023-07-04",
+      "oficial_minorista": 272.06,
+      "oficial_mayorista": 259.15,
+      "var_diaria_pct": 0.19,
+      "brecha_pct": 4.98
+    },
+    {
+      "fecha": "2023-07-05",
+      "oficial_minorista": 273.32,
+      "oficial_mayorista": 259.8,
+      "var_diaria_pct": 0.46,
+      "brecha_pct": 5.2
+    },
+    {
+      "fecha": "2023-07-06",
+      "oficial_minorista": 273.71,
+      "oficial_mayorista": 260.32,
+      "var_diaria_pct": 0.14,
+      "brecha_pct": 5.14
+    },
+    {
+      "fecha": "2023-07-07",
+      "oficial_minorista": 274.39,
+      "oficial_mayorista": 260.98,
+      "var_diaria_pct": 0.25,
+      "brecha_pct": 5.14
+    },
+    {
+      "fecha": "2023-07-10",
+      "oficial_minorista": 275.81,
+      "oficial_mayorista": 262.65,
+      "var_diaria_pct": 0.52,
+      "brecha_pct": 5.01
+    },
+    {
+      "fecha": "2023-07-11",
+      "oficial_minorista": 276.53,
+      "oficial_mayorista": 263.32,
+      "var_diaria_pct": 0.26,
+      "brecha_pct": 5.02
+    },
+    {
+      "fecha": "2023-07-12",
+      "oficial_minorista": 276.89,
+      "oficial_mayorista": 263.93,
+      "var_diaria_pct": 0.13,
+      "brecha_pct": 4.91
+    },
+    {
+      "fecha": "2023-07-13",
+      "oficial_minorista": 277.77,
+      "oficial_mayorista": 264.52,
+      "var_diaria_pct": 0.32,
+      "brecha_pct": 5.01
+    },
+    {
+      "fecha": "2023-07-14",
+      "oficial_minorista": 278.47,
+      "oficial_mayorista": 265.14,
+      "var_diaria_pct": 0.25,
+      "brecha_pct": 5.03
+    },
+    {
+      "fecha": "2023-07-17",
+      "oficial_minorista": 280.32,
+      "oficial_mayorista": 266.79,
+      "var_diaria_pct": 0.66,
+      "brecha_pct": 5.07
+    },
+    {
+      "fecha": "2023-07-18",
+      "oficial_minorista": 280.59,
+      "oficial_mayorista": 267.58,
+      "var_diaria_pct": 0.1,
+      "brecha_pct": 4.86
+    },
+    {
+      "fecha": "2023-07-19",
+      "oficial_minorista": 281.35,
+      "oficial_mayorista": 268.23,
+      "var_diaria_pct": 0.27,
+      "brecha_pct": 4.89
+    },
+    {
+      "fecha": "2023-07-20",
+      "oficial_minorista": 281.66,
+      "oficial_mayorista": 268.77,
+      "var_diaria_pct": 0.11,
+      "brecha_pct": 4.79
+    },
+    {
+      "fecha": "2023-07-21",
+      "oficial_minorista": 282.54,
+      "oficial_mayorista": 269.42,
+      "var_diaria_pct": 0.31,
+      "brecha_pct": 4.87
+    },
+    {
+      "fecha": "2023-07-24",
+      "oficial_minorista": 284.37,
+      "oficial_mayorista": 271.19,
+      "var_diaria_pct": 0.65,
+      "brecha_pct": 4.86
+    },
+    {
+      "fecha": "2023-07-25",
+      "oficial_minorista": 284.65,
+      "oficial_mayorista": 271.67,
+      "var_diaria_pct": 0.1,
+      "brecha_pct": 4.78
+    },
+    {
+      "fecha": "2023-07-26",
+      "oficial_minorista": 285.2,
+      "oficial_mayorista": 272.4,
+      "var_diaria_pct": 0.19,
+      "brecha_pct": 4.7
+    },
+    {
+      "fecha": "2023-07-27",
+      "oficial_minorista": 285.8,
+      "oficial_mayorista": 273.0,
+      "var_diaria_pct": 0.21,
+      "brecha_pct": 4.69
+    },
+    {
+      "fecha": "2023-07-28",
+      "oficial_minorista": 286.57,
+      "oficial_mayorista": 273.63,
+      "var_diaria_pct": 0.27,
+      "brecha_pct": 4.73
+    },
+    {
+      "fecha": "2023-07-31",
+      "oficial_minorista": 287.92,
+      "oficial_mayorista": 275.28,
+      "var_diaria_pct": 0.47,
+      "brecha_pct": 4.59
+    },
+    {
+      "fecha": "2023-08-01",
+      "oficial_minorista": 289.17,
+      "oficial_mayorista": 276.14,
+      "var_diaria_pct": 0.43,
+      "brecha_pct": 4.72
+    },
+    {
+      "fecha": "2023-08-02",
+      "oficial_minorista": 290.27,
+      "oficial_mayorista": 277.34,
+      "var_diaria_pct": 0.38,
+      "brecha_pct": 4.66
+    },
+    {
+      "fecha": "2023-08-03",
+      "oficial_minorista": 291.33,
+      "oficial_mayorista": 278.28,
+      "var_diaria_pct": 0.37,
+      "brecha_pct": 4.69
+    },
+    {
+      "fecha": "2023-08-04",
+      "oficial_minorista": 292.2,
+      "oficial_mayorista": 279.32,
+      "var_diaria_pct": 0.3,
+      "brecha_pct": 4.61
+    },
+    {
+      "fecha": "2023-08-07",
+      "oficial_minorista": 295.25,
+      "oficial_mayorista": 283.15,
+      "var_diaria_pct": 1.04,
+      "brecha_pct": 4.27
+    },
+    {
+      "fecha": "2023-08-08",
+      "oficial_minorista": 296.52,
+      "oficial_mayorista": 284.19,
+      "var_diaria_pct": 0.43,
+      "brecha_pct": 4.34
+    },
+    {
+      "fecha": "2023-08-09",
+      "oficial_minorista": 297.82,
+      "oficial_mayorista": 285.18,
+      "var_diaria_pct": 0.44,
+      "brecha_pct": 4.43
+    },
+    {
+      "fecha": "2023-08-10",
+      "oficial_minorista": 298.81,
+      "oficial_mayorista": 286.19,
+      "var_diaria_pct": 0.33,
+      "brecha_pct": 4.41
+    },
+    {
+      "fecha": "2023-08-11",
+      "oficial_minorista": 300.01,
+      "oficial_mayorista": 287.29,
+      "var_diaria_pct": 0.4,
+      "brecha_pct": 4.43
+    },
+    {
+      "fecha": "2023-08-14",
+      "oficial_minorista": 366.18,
+      "oficial_mayorista": 349.98,
+      "var_diaria_pct": 22.06,
+      "brecha_pct": 4.63
+    },
+    {
+      "fecha": "2023-08-15",
+      "oficial_minorista": 366.63,
+      "oficial_mayorista": 350.01,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 4.75
+    },
+    {
+      "fecha": "2023-08-16",
+      "oficial_minorista": 366.89,
+      "oficial_mayorista": 350.0,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 4.83
+    },
+    {
+      "fecha": "2023-08-17",
+      "oficial_minorista": 366.55,
+      "oficial_mayorista": 349.98,
+      "var_diaria_pct": -0.09,
+      "brecha_pct": 4.74
+    },
+    {
+      "fecha": "2023-08-18",
+      "oficial_minorista": 366.57,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.01,
+      "brecha_pct": 4.73
+    },
+    {
+      "fecha": "2023-08-22",
+      "oficial_minorista": 367.03,
+      "oficial_mayorista": 350.01,
+      "var_diaria_pct": 0.13,
+      "brecha_pct": 4.86
+    },
+    {
+      "fecha": "2023-08-23",
+      "oficial_minorista": 367.11,
+      "oficial_mayorista": 349.98,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 4.9
+    },
+    {
+      "fecha": "2023-08-24",
+      "oficial_minorista": 367.37,
+      "oficial_mayorista": 349.98,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 4.97
+    },
+    {
+      "fecha": "2023-08-25",
+      "oficial_minorista": 367.0,
+      "oficial_mayorista": 349.98,
+      "var_diaria_pct": -0.1,
+      "brecha_pct": 4.86
+    },
+    {
+      "fecha": "2023-08-28",
+      "oficial_minorista": 367.0,
+      "oficial_mayorista": 349.99,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 4.86
+    },
+    {
+      "fecha": "2023-08-29",
+      "oficial_minorista": 367.0,
+      "oficial_mayorista": 349.98,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 4.86
+    },
+    {
+      "fecha": "2023-08-30",
+      "oficial_minorista": 367.09,
+      "oficial_mayorista": 349.98,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 4.89
+    },
+    {
+      "fecha": "2023-08-31",
+      "oficial_minorista": 366.63,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": -0.13,
+      "brecha_pct": 4.75
+    },
+    {
+      "fecha": "2023-09-01",
+      "oficial_minorista": 367.02,
+      "oficial_mayorista": 350.0,
+      "var_diaria_pct": 0.11,
+      "brecha_pct": 4.86
+    },
+    {
+      "fecha": "2023-09-04",
+      "oficial_minorista": 367.01,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": -0.0,
+      "brecha_pct": 4.85
+    },
+    {
+      "fecha": "2023-09-05",
+      "oficial_minorista": 367.01,
+      "oficial_mayorista": 349.99,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 4.86
+    },
+    {
+      "fecha": "2023-09-06",
+      "oficial_minorista": 367.01,
+      "oficial_mayorista": 350.0,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 4.86
+    },
+    {
+      "fecha": "2023-09-07",
+      "oficial_minorista": 367.0,
+      "oficial_mayorista": 349.99,
+      "var_diaria_pct": -0.0,
+      "brecha_pct": 4.86
+    },
+    {
+      "fecha": "2023-09-08",
+      "oficial_minorista": 367.01,
+      "oficial_mayorista": 349.98,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 4.87
+    },
+    {
+      "fecha": "2023-09-11",
+      "oficial_minorista": 366.72,
+      "oficial_mayorista": 349.98,
+      "var_diaria_pct": -0.08,
+      "brecha_pct": 4.78
+    },
+    {
+      "fecha": "2023-09-12",
+      "oficial_minorista": 366.73,
+      "oficial_mayorista": 349.98,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 4.79
+    },
+    {
+      "fecha": "2023-09-13",
+      "oficial_minorista": 366.72,
+      "oficial_mayorista": 349.98,
+      "var_diaria_pct": -0.0,
+      "brecha_pct": 4.78
+    },
+    {
+      "fecha": "2023-09-14",
+      "oficial_minorista": 367.09,
+      "oficial_mayorista": 349.98,
+      "var_diaria_pct": 0.1,
+      "brecha_pct": 4.89
+    },
+    {
+      "fecha": "2023-09-15",
+      "oficial_minorista": 367.01,
+      "oficial_mayorista": 349.99,
+      "var_diaria_pct": -0.02,
+      "brecha_pct": 4.86
+    },
+    {
+      "fecha": "2023-09-18",
+      "oficial_minorista": 367.09,
+      "oficial_mayorista": 349.99,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 4.89
+    },
+    {
+      "fecha": "2023-09-19",
+      "oficial_minorista": 366.64,
+      "oficial_mayorista": 349.98,
+      "var_diaria_pct": -0.12,
+      "brecha_pct": 4.76
+    },
+    {
+      "fecha": "2023-09-20",
+      "oficial_minorista": 367.01,
+      "oficial_mayorista": 350.0,
+      "var_diaria_pct": 0.1,
+      "brecha_pct": 4.86
+    },
+    {
+      "fecha": "2023-09-21",
+      "oficial_minorista": 367.09,
+      "oficial_mayorista": 349.98,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 4.89
+    },
+    {
+      "fecha": "2023-09-22",
+      "oficial_minorista": 367.01,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": -0.02,
+      "brecha_pct": 4.85
+    },
+    {
+      "fecha": "2023-09-25",
+      "oficial_minorista": 366.98,
+      "oficial_mayorista": 350.01,
+      "var_diaria_pct": -0.01,
+      "brecha_pct": 4.85
+    },
+    {
+      "fecha": "2023-09-26",
+      "oficial_minorista": 366.98,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 4.84
+    },
+    {
+      "fecha": "2023-09-27",
+      "oficial_minorista": 366.64,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": -0.09,
+      "brecha_pct": 4.75
+    },
+    {
+      "fecha": "2023-09-28",
+      "oficial_minorista": 367.01,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.1,
+      "brecha_pct": 4.85
+    },
+    {
+      "fecha": "2023-09-29",
+      "oficial_minorista": 365.6,
+      "oficial_mayorista": 350.01,
+      "var_diaria_pct": -0.38,
+      "brecha_pct": 4.45
+    },
+    {
+      "fecha": "2023-10-02",
+      "oficial_minorista": 367.01,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.39,
+      "brecha_pct": 4.85
+    },
+    {
+      "fecha": "2023-10-03",
+      "oficial_minorista": 366.65,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": -0.1,
+      "brecha_pct": 4.75
+    },
+    {
+      "fecha": "2023-10-04",
+      "oficial_minorista": 367.09,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 4.88
+    },
+    {
+      "fecha": "2023-10-05",
+      "oficial_minorista": 366.65,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": -0.12,
+      "brecha_pct": 4.75
+    },
+    {
+      "fecha": "2023-10-06",
+      "oficial_minorista": 367.02,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.1,
+      "brecha_pct": 4.86
+    },
+    {
+      "fecha": "2023-10-09",
+      "oficial_minorista": 367.18,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.04,
+      "brecha_pct": 4.9
+    },
+    {
+      "fecha": "2023-10-10",
+      "oficial_minorista": 367.01,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": -0.05,
+      "brecha_pct": 4.85
+    },
+    {
+      "fecha": "2023-10-11",
+      "oficial_minorista": 367.01,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 4.85
+    },
+    {
+      "fecha": "2023-10-12",
+      "oficial_minorista": 367.46,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 4.98
+    },
+    {
+      "fecha": "2023-10-17",
+      "oficial_minorista": 367.59,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.04,
+      "brecha_pct": 5.02
+    },
+    {
+      "fecha": "2023-10-18",
+      "oficial_minorista": 367.14,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": -0.12,
+      "brecha_pct": 4.89
+    },
+    {
+      "fecha": "2023-10-19",
+      "oficial_minorista": 367.17,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.01,
+      "brecha_pct": 4.9
+    },
+    {
+      "fecha": "2023-10-20",
+      "oficial_minorista": 368.03,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.23,
+      "brecha_pct": 5.14
+    },
+    {
+      "fecha": "2023-10-23",
+      "oficial_minorista": 367.91,
+      "oficial_mayorista": 350.0,
+      "var_diaria_pct": -0.03,
+      "brecha_pct": 5.12
+    },
+    {
+      "fecha": "2023-10-24",
+      "oficial_minorista": 367.93,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.01,
+      "brecha_pct": 5.12
+    },
+    {
+      "fecha": "2023-10-25",
+      "oficial_minorista": 367.72,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": -0.06,
+      "brecha_pct": 5.06
+    },
+    {
+      "fecha": "2023-10-26",
+      "oficial_minorista": 368.1,
+      "oficial_mayorista": 350.01,
+      "var_diaria_pct": 0.1,
+      "brecha_pct": 5.17
+    },
+    {
+      "fecha": "2023-10-27",
+      "oficial_minorista": 367.93,
+      "oficial_mayorista": 350.01,
+      "var_diaria_pct": -0.05,
+      "brecha_pct": 5.12
+    },
+    {
+      "fecha": "2023-10-30",
+      "oficial_minorista": 367.88,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": -0.01,
+      "brecha_pct": 5.1
+    },
+    {
+      "fecha": "2023-10-31",
+      "oficial_minorista": 367.94,
+      "oficial_mayorista": 350.01,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 5.12
+    },
+    {
+      "fecha": "2023-11-01",
+      "oficial_minorista": 367.93,
+      "oficial_mayorista": 349.99,
+      "var_diaria_pct": -0.0,
+      "brecha_pct": 5.13
+    },
+    {
+      "fecha": "2023-11-02",
+      "oficial_minorista": 368.05,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 5.15
+    },
+    {
+      "fecha": "2023-11-03",
+      "oficial_minorista": 368.05,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 5.15
+    },
+    {
+      "fecha": "2023-11-07",
+      "oficial_minorista": 367.87,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": -0.05,
+      "brecha_pct": 5.1
+    },
+    {
+      "fecha": "2023-11-08",
+      "oficial_minorista": 368.05,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.05,
+      "brecha_pct": 5.15
+    },
+    {
+      "fecha": "2023-11-09",
+      "oficial_minorista": 367.93,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": -0.03,
+      "brecha_pct": 5.12
+    },
+    {
+      "fecha": "2023-11-10",
+      "oficial_minorista": 368.05,
+      "oficial_mayorista": 350.0,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 5.16
+    },
+    {
+      "fecha": "2023-11-13",
+      "oficial_minorista": 367.93,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": -0.03,
+      "brecha_pct": 5.12
+    },
+    {
+      "fecha": "2023-11-14",
+      "oficial_minorista": 367.93,
+      "oficial_mayorista": 350.02,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 5.12
+    },
+    {
+      "fecha": "2023-11-15",
+      "oficial_minorista": 370.51,
+      "oficial_mayorista": 353.01,
+      "var_diaria_pct": 0.7,
+      "brecha_pct": 4.96
+    },
+    {
+      "fecha": "2023-11-16",
+      "oficial_minorista": 370.94,
+      "oficial_mayorista": 353.48,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 4.94
+    },
+    {
+      "fecha": "2023-11-17",
+      "oficial_minorista": 371.55,
+      "oficial_mayorista": 354.01,
+      "var_diaria_pct": 0.16,
+      "brecha_pct": 4.96
+    },
+    {
+      "fecha": "2023-11-21",
+      "oficial_minorista": 373.71,
+      "oficial_mayorista": 356.02,
+      "var_diaria_pct": 0.58,
+      "brecha_pct": 4.97
+    },
+    {
+      "fecha": "2023-11-22",
+      "oficial_minorista": 374.33,
+      "oficial_mayorista": 356.51,
+      "var_diaria_pct": 0.17,
+      "brecha_pct": 5.0
+    },
+    {
+      "fecha": "2023-11-23",
+      "oficial_minorista": 374.51,
+      "oficial_mayorista": 357.01,
+      "var_diaria_pct": 0.05,
+      "brecha_pct": 4.9
+    },
+    {
+      "fecha": "2023-11-24",
+      "oficial_minorista": 375.38,
+      "oficial_mayorista": 357.52,
+      "var_diaria_pct": 0.23,
+      "brecha_pct": 4.99
+    },
+    {
+      "fecha": "2023-11-27",
+      "oficial_minorista": 376.69,
+      "oficial_mayorista": 359.02,
+      "var_diaria_pct": 0.35,
+      "brecha_pct": 4.92
+    },
+    {
+      "fecha": "2023-11-28",
+      "oficial_minorista": 377.55,
+      "oficial_mayorista": 359.52,
+      "var_diaria_pct": 0.23,
+      "brecha_pct": 5.01
+    },
+    {
+      "fecha": "2023-11-29",
+      "oficial_minorista": 377.84,
+      "oficial_mayorista": 360.01,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 4.95
+    },
+    {
+      "fecha": "2023-11-30",
+      "oficial_minorista": 378.37,
+      "oficial_mayorista": 360.52,
+      "var_diaria_pct": 0.14,
+      "brecha_pct": 4.95
+    },
+    {
+      "fecha": "2023-12-01",
+      "oficial_minorista": 379.18,
+      "oficial_mayorista": 361.02,
+      "var_diaria_pct": 0.21,
+      "brecha_pct": 5.03
+    },
+    {
+      "fecha": "2023-12-04",
+      "oficial_minorista": 380.37,
+      "oficial_mayorista": 362.52,
+      "var_diaria_pct": 0.31,
+      "brecha_pct": 4.92
+    },
+    {
+      "fecha": "2023-12-05",
+      "oficial_minorista": 381.0,
+      "oficial_mayorista": 363.02,
+      "var_diaria_pct": 0.17,
+      "brecha_pct": 4.95
+    },
+    {
+      "fecha": "2023-12-06",
+      "oficial_minorista": 381.31,
+      "oficial_mayorista": 363.55,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 4.89
+    },
+    {
+      "fecha": "2023-12-07",
+      "oficial_minorista": 390.97,
+      "oficial_mayorista": 364.41,
+      "var_diaria_pct": 2.53,
+      "brecha_pct": 7.29
+    },
+    {
+      "fecha": "2023-12-11",
+      "oficial_minorista": 462.4,
+      "oficial_mayorista": 366.0,
+      "var_diaria_pct": 18.27,
+      "brecha_pct": 26.34
+    },
+    {
+      "fecha": "2023-12-12",
+      "oficial_minorista": 587.57,
+      "oficial_mayorista": 366.5,
+      "var_diaria_pct": 27.07,
+      "brecha_pct": 60.32
+    },
+    {
+      "fecha": "2023-12-13",
+      "oficial_minorista": 832.64,
+      "oficial_mayorista": 799.98,
+      "var_diaria_pct": 41.71,
+      "brecha_pct": 4.08
+    },
+    {
+      "fecha": "2023-12-14",
+      "oficial_minorista": 837.91,
+      "oficial_mayorista": 800.52,
+      "var_diaria_pct": 0.63,
+      "brecha_pct": 4.67
+    },
+    {
+      "fecha": "2023-12-15",
+      "oficial_minorista": 838.18,
+      "oficial_mayorista": 801.08,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 4.63
+    },
+    {
+      "fecha": "2023-12-18",
+      "oficial_minorista": 840.23,
+      "oficial_mayorista": 802.62,
+      "var_diaria_pct": 0.24,
+      "brecha_pct": 4.69
+    },
+    {
+      "fecha": "2023-12-19",
+      "oficial_minorista": 841.28,
+      "oficial_mayorista": 803.18,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 4.74
+    },
+    {
+      "fecha": "2023-12-20",
+      "oficial_minorista": 841.46,
+      "oficial_mayorista": 803.72,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 4.7
+    },
+    {
+      "fecha": "2023-12-21",
+      "oficial_minorista": 842.68,
+      "oficial_mayorista": 804.22,
+      "var_diaria_pct": 0.14,
+      "brecha_pct": 4.78
+    },
+    {
+      "fecha": "2023-12-22",
+      "oficial_minorista": 843.78,
+      "oficial_mayorista": 804.78,
+      "var_diaria_pct": 0.13,
+      "brecha_pct": 4.85
+    },
+    {
+      "fecha": "2023-12-26",
+      "oficial_minorista": 843.55,
+      "oficial_mayorista": 806.88,
+      "var_diaria_pct": -0.03,
+      "brecha_pct": 4.54
+    },
+    {
+      "fecha": "2023-12-27",
+      "oficial_minorista": 843.51,
+      "oficial_mayorista": 807.42,
+      "var_diaria_pct": -0.0,
+      "brecha_pct": 4.47
+    },
+    {
+      "fecha": "2023-12-28",
+      "oficial_minorista": 844.66,
+      "oficial_mayorista": 807.98,
+      "var_diaria_pct": 0.14,
+      "brecha_pct": 4.54
+    },
+    {
+      "fecha": "2023-12-29",
+      "oficial_minorista": 847.11,
+      "oficial_mayorista": 808.48,
+      "var_diaria_pct": 0.29,
+      "brecha_pct": 4.78
+    },
+    {
+      "fecha": "2024-01-02",
+      "oficial_minorista": 851.25,
+      "oficial_mayorista": 810.65,
+      "var_diaria_pct": 0.49,
+      "brecha_pct": 5.01
+    },
+    {
+      "fecha": "2024-01-03",
+      "oficial_minorista": 852.69,
+      "oficial_mayorista": 811.15,
+      "var_diaria_pct": 0.17,
+      "brecha_pct": 5.12
+    },
+    {
+      "fecha": "2024-01-04",
+      "oficial_minorista": 853.15,
+      "oficial_mayorista": 811.75,
+      "var_diaria_pct": 0.05,
+      "brecha_pct": 5.1
+    },
+    {
+      "fecha": "2024-01-05",
+      "oficial_minorista": 852.99,
+      "oficial_mayorista": 812.25,
+      "var_diaria_pct": -0.02,
+      "brecha_pct": 5.02
+    },
+    {
+      "fecha": "2024-01-08",
+      "oficial_minorista": 857.62,
+      "oficial_mayorista": 813.85,
+      "var_diaria_pct": 0.54,
+      "brecha_pct": 5.38
+    },
+    {
+      "fecha": "2024-01-09",
+      "oficial_minorista": 859.0,
+      "oficial_mayorista": 814.35,
+      "var_diaria_pct": 0.16,
+      "brecha_pct": 5.48
+    },
+    {
+      "fecha": "2024-01-10",
+      "oficial_minorista": 857.87,
+      "oficial_mayorista": 814.95,
+      "var_diaria_pct": -0.13,
+      "brecha_pct": 5.27
+    },
+    {
+      "fecha": "2024-01-11",
+      "oficial_minorista": 860.49,
+      "oficial_mayorista": 815.45,
+      "var_diaria_pct": 0.31,
+      "brecha_pct": 5.52
+    },
+    {
+      "fecha": "2024-01-12",
+      "oficial_minorista": 860.65,
+      "oficial_mayorista": 816.05,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 5.47
+    },
+    {
+      "fecha": "2024-01-15",
+      "oficial_minorista": 863.62,
+      "oficial_mayorista": 817.65,
+      "var_diaria_pct": 0.35,
+      "brecha_pct": 5.62
+    },
+    {
+      "fecha": "2024-01-16",
+      "oficial_minorista": 864.65,
+      "oficial_mayorista": 818.15,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 5.68
+    },
+    {
+      "fecha": "2024-01-17",
+      "oficial_minorista": 865.65,
+      "oficial_mayorista": 818.65,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 5.74
+    },
+    {
+      "fecha": "2024-01-18",
+      "oficial_minorista": 866.51,
+      "oficial_mayorista": 819.25,
+      "var_diaria_pct": 0.1,
+      "brecha_pct": 5.77
+    },
+    {
+      "fecha": "2024-01-19",
+      "oficial_minorista": 868.8,
+      "oficial_mayorista": 819.75,
+      "var_diaria_pct": 0.26,
+      "brecha_pct": 5.98
+    },
+    {
+      "fecha": "2024-01-22",
+      "oficial_minorista": 868.15,
+      "oficial_mayorista": 821.45,
+      "var_diaria_pct": -0.07,
+      "brecha_pct": 5.69
+    },
+    {
+      "fecha": "2024-01-23",
+      "oficial_minorista": 869.92,
+      "oficial_mayorista": 821.95,
+      "var_diaria_pct": 0.2,
+      "brecha_pct": 5.84
+    },
+    {
+      "fecha": "2024-01-24",
+      "oficial_minorista": 870.63,
+      "oficial_mayorista": 822.45,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 5.86
+    },
+    {
+      "fecha": "2024-01-25",
+      "oficial_minorista": 870.05,
+      "oficial_mayorista": 823.05,
+      "var_diaria_pct": -0.07,
+      "brecha_pct": 5.71
+    },
+    {
+      "fecha": "2024-01-26",
+      "oficial_minorista": 871.96,
+      "oficial_mayorista": 823.55,
+      "var_diaria_pct": 0.22,
+      "brecha_pct": 5.88
+    },
+    {
+      "fecha": "2024-01-29",
+      "oficial_minorista": 873.5,
+      "oficial_mayorista": 825.25,
+      "var_diaria_pct": 0.18,
+      "brecha_pct": 5.85
+    },
+    {
+      "fecha": "2024-01-30",
+      "oficial_minorista": 875.12,
+      "oficial_mayorista": 825.75,
+      "var_diaria_pct": 0.19,
+      "brecha_pct": 5.98
+    },
+    {
+      "fecha": "2024-01-31",
+      "oficial_minorista": 872.89,
+      "oficial_mayorista": 826.25,
+      "var_diaria_pct": -0.25,
+      "brecha_pct": 5.64
+    },
+    {
+      "fecha": "2024-02-01",
+      "oficial_minorista": 871.93,
+      "oficial_mayorista": 826.85,
+      "var_diaria_pct": -0.11,
+      "brecha_pct": 5.45
+    },
+    {
+      "fecha": "2024-02-02",
+      "oficial_minorista": 876.62,
+      "oficial_mayorista": 827.35,
+      "var_diaria_pct": 0.54,
+      "brecha_pct": 5.96
+    },
+    {
+      "fecha": "2024-02-05",
+      "oficial_minorista": 876.88,
+      "oficial_mayorista": 829.05,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 5.77
+    },
+    {
+      "fecha": "2024-02-06",
+      "oficial_minorista": 877.03,
+      "oficial_mayorista": 829.55,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 5.72
+    },
+    {
+      "fecha": "2024-02-07",
+      "oficial_minorista": 878.13,
+      "oficial_mayorista": 830.15,
+      "var_diaria_pct": 0.13,
+      "brecha_pct": 5.78
+    },
+    {
+      "fecha": "2024-02-08",
+      "oficial_minorista": 878.35,
+      "oficial_mayorista": 830.65,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 5.74
+    },
+    {
+      "fecha": "2024-02-09",
+      "oficial_minorista": 877.34,
+      "oficial_mayorista": 831.25,
+      "var_diaria_pct": -0.11,
+      "brecha_pct": 5.54
+    },
+    {
+      "fecha": "2024-02-14",
+      "oficial_minorista": 880.59,
+      "oficial_mayorista": 833.95,
+      "var_diaria_pct": 0.37,
+      "brecha_pct": 5.59
+    },
+    {
+      "fecha": "2024-02-15",
+      "oficial_minorista": 880.57,
+      "oficial_mayorista": 834.57,
+      "var_diaria_pct": -0.0,
+      "brecha_pct": 5.51
+    },
+    {
+      "fecha": "2024-02-16",
+      "oficial_minorista": 879.16,
+      "oficial_mayorista": 835.05,
+      "var_diaria_pct": -0.16,
+      "brecha_pct": 5.28
+    },
+    {
+      "fecha": "2024-02-19",
+      "oficial_minorista": 882.04,
+      "oficial_mayorista": 836.75,
+      "var_diaria_pct": 0.33,
+      "brecha_pct": 5.41
+    },
+    {
+      "fecha": "2024-02-20",
+      "oficial_minorista": 882.45,
+      "oficial_mayorista": 837.25,
+      "var_diaria_pct": 0.05,
+      "brecha_pct": 5.4
+    },
+    {
+      "fecha": "2024-02-21",
+      "oficial_minorista": 882.79,
+      "oficial_mayorista": 837.85,
+      "var_diaria_pct": 0.04,
+      "brecha_pct": 5.36
+    },
+    {
+      "fecha": "2024-02-22",
+      "oficial_minorista": 879.81,
+      "oficial_mayorista": 838.35,
+      "var_diaria_pct": -0.34,
+      "brecha_pct": 4.95
+    },
+    {
+      "fecha": "2024-02-23",
+      "oficial_minorista": 883.65,
+      "oficial_mayorista": 838.95,
+      "var_diaria_pct": 0.44,
+      "brecha_pct": 5.33
+    },
+    {
+      "fecha": "2024-02-26",
+      "oficial_minorista": 883.8,
+      "oficial_mayorista": 840.65,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 5.13
+    },
+    {
+      "fecha": "2024-02-27",
+      "oficial_minorista": 884.03,
+      "oficial_mayorista": 841.15,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 5.1
+    },
+    {
+      "fecha": "2024-02-28",
+      "oficial_minorista": 888.7,
+      "oficial_mayorista": 841.75,
+      "var_diaria_pct": 0.53,
+      "brecha_pct": 5.58
+    },
+    {
+      "fecha": "2024-02-29",
+      "oficial_minorista": 887.5,
+      "oficial_mayorista": 842.25,
+      "var_diaria_pct": -0.14,
+      "brecha_pct": 5.37
+    },
+    {
+      "fecha": "2024-03-01",
+      "oficial_minorista": 885.88,
+      "oficial_mayorista": 842.75,
+      "var_diaria_pct": -0.18,
+      "brecha_pct": 5.12
+    },
+    {
+      "fecha": "2024-03-04",
+      "oficial_minorista": 887.61,
+      "oficial_mayorista": 844.25,
+      "var_diaria_pct": 0.2,
+      "brecha_pct": 5.14
+    },
+    {
+      "fecha": "2024-03-05",
+      "oficial_minorista": 892.34,
+      "oficial_mayorista": 845.25,
+      "var_diaria_pct": 0.53,
+      "brecha_pct": 5.57
+    },
+    {
+      "fecha": "2024-03-06",
+      "oficial_minorista": 889.49,
+      "oficial_mayorista": 845.75,
+      "var_diaria_pct": -0.32,
+      "brecha_pct": 5.17
+    },
+    {
+      "fecha": "2024-03-07",
+      "oficial_minorista": 891.28,
+      "oficial_mayorista": 846.25,
+      "var_diaria_pct": 0.2,
+      "brecha_pct": 5.32
+    },
+    {
+      "fecha": "2024-03-08",
+      "oficial_minorista": 892.0,
+      "oficial_mayorista": 846.75,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 5.34
+    },
+    {
+      "fecha": "2024-03-11",
+      "oficial_minorista": 894.34,
+      "oficial_mayorista": 848.25,
+      "var_diaria_pct": 0.26,
+      "brecha_pct": 5.43
+    },
+    {
+      "fecha": "2024-03-12",
+      "oficial_minorista": 894.5,
+      "oficial_mayorista": 848.75,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 5.39
+    },
+    {
+      "fecha": "2024-03-13",
+      "oficial_minorista": 894.95,
+      "oficial_mayorista": 849.75,
+      "var_diaria_pct": 0.05,
+      "brecha_pct": 5.32
+    },
+    {
+      "fecha": "2024-03-14",
+      "oficial_minorista": 897.33,
+      "oficial_mayorista": 850.25,
+      "var_diaria_pct": 0.27,
+      "brecha_pct": 5.54
+    },
+    {
+      "fecha": "2024-03-15",
+      "oficial_minorista": 895.15,
+      "oficial_mayorista": 850.75,
+      "var_diaria_pct": -0.24,
+      "brecha_pct": 5.22
+    },
+    {
+      "fecha": "2024-03-18",
+      "oficial_minorista": 896.91,
+      "oficial_mayorista": 852.25,
+      "var_diaria_pct": 0.2,
+      "brecha_pct": 5.24
+    },
+    {
+      "fecha": "2024-03-19",
+      "oficial_minorista": 898.48,
+      "oficial_mayorista": 852.75,
+      "var_diaria_pct": 0.18,
+      "brecha_pct": 5.36
+    },
+    {
+      "fecha": "2024-03-20",
+      "oficial_minorista": 898.22,
+      "oficial_mayorista": 853.25,
+      "var_diaria_pct": -0.03,
+      "brecha_pct": 5.27
+    },
+    {
+      "fecha": "2024-03-21",
+      "oficial_minorista": 897.86,
+      "oficial_mayorista": 854.25,
+      "var_diaria_pct": -0.04,
+      "brecha_pct": 5.11
+    },
+    {
+      "fecha": "2024-03-22",
+      "oficial_minorista": 898.58,
+      "oficial_mayorista": 854.75,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 5.13
+    },
+    {
+      "fecha": "2024-03-25",
+      "oficial_minorista": 900.42,
+      "oficial_mayorista": 856.25,
+      "var_diaria_pct": 0.2,
+      "brecha_pct": 5.16
+    },
+    {
+      "fecha": "2024-03-26",
+      "oficial_minorista": 900.45,
+      "oficial_mayorista": 856.75,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 5.1
+    },
+    {
+      "fecha": "2024-03-27",
+      "oficial_minorista": 901.63,
+      "oficial_mayorista": 857.42,
+      "var_diaria_pct": 0.13,
+      "brecha_pct": 5.16
+    },
+    {
+      "fecha": "2024-04-03",
+      "oficial_minorista": 905.3,
+      "oficial_mayorista": 861.25,
+      "var_diaria_pct": 0.41,
+      "brecha_pct": 5.11
+    },
+    {
+      "fecha": "2024-04-04",
+      "oficial_minorista": 899.79,
+      "oficial_mayorista": 861.75,
+      "var_diaria_pct": -0.61,
+      "brecha_pct": 4.41
+    },
+    {
+      "fecha": "2024-04-05",
+      "oficial_minorista": 905.3,
+      "oficial_mayorista": 862.75,
+      "var_diaria_pct": 0.61,
+      "brecha_pct": 4.93
+    },
+    {
+      "fecha": "2024-04-08",
+      "oficial_minorista": 908.79,
+      "oficial_mayorista": 864.25,
+      "var_diaria_pct": 0.39,
+      "brecha_pct": 5.15
+    },
+    {
+      "fecha": "2024-04-09",
+      "oficial_minorista": 907.39,
+      "oficial_mayorista": 864.75,
+      "var_diaria_pct": -0.15,
+      "brecha_pct": 4.93
+    },
+    {
+      "fecha": "2024-04-10",
+      "oficial_minorista": 907.61,
+      "oficial_mayorista": 865.25,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 4.9
+    },
+    {
+      "fecha": "2024-04-11",
+      "oficial_minorista": 910.82,
+      "oficial_mayorista": 865.75,
+      "var_diaria_pct": 0.35,
+      "brecha_pct": 5.21
+    },
+    {
+      "fecha": "2024-04-12",
+      "oficial_minorista": 913.27,
+      "oficial_mayorista": 866.75,
+      "var_diaria_pct": 0.27,
+      "brecha_pct": 5.37
+    },
+    {
+      "fecha": "2024-04-15",
+      "oficial_minorista": 912.63,
+      "oficial_mayorista": 868.25,
+      "var_diaria_pct": -0.07,
+      "brecha_pct": 5.11
+    },
+    {
+      "fecha": "2024-04-16",
+      "oficial_minorista": 912.61,
+      "oficial_mayorista": 868.75,
+      "var_diaria_pct": -0.0,
+      "brecha_pct": 5.05
+    },
+    {
+      "fecha": "2024-04-17",
+      "oficial_minorista": 913.23,
+      "oficial_mayorista": 869.25,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 5.06
+    },
+    {
+      "fecha": "2024-04-18",
+      "oficial_minorista": 910.3,
+      "oficial_mayorista": 869.75,
+      "var_diaria_pct": -0.32,
+      "brecha_pct": 4.66
+    },
+    {
+      "fecha": "2024-04-19",
+      "oficial_minorista": 912.74,
+      "oficial_mayorista": 870.75,
+      "var_diaria_pct": 0.27,
+      "brecha_pct": 4.82
+    },
+    {
+      "fecha": "2024-04-22",
+      "oficial_minorista": 915.8,
+      "oficial_mayorista": 872.25,
+      "var_diaria_pct": 0.34,
+      "brecha_pct": 4.99
+    },
+    {
+      "fecha": "2024-04-23",
+      "oficial_minorista": 915.4,
+      "oficial_mayorista": 872.75,
+      "var_diaria_pct": -0.04,
+      "brecha_pct": 4.89
+    },
+    {
+      "fecha": "2024-04-24",
+      "oficial_minorista": 915.35,
+      "oficial_mayorista": 873.25,
+      "var_diaria_pct": -0.01,
+      "brecha_pct": 4.82
+    },
+    {
+      "fecha": "2024-04-25",
+      "oficial_minorista": 916.05,
+      "oficial_mayorista": 873.75,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 4.84
+    },
+    {
+      "fecha": "2024-04-26",
+      "oficial_minorista": 918.36,
+      "oficial_mayorista": 874.75,
+      "var_diaria_pct": 0.25,
+      "brecha_pct": 4.99
+    },
+    {
+      "fecha": "2024-04-29",
+      "oficial_minorista": 915.62,
+      "oficial_mayorista": 876.42,
+      "var_diaria_pct": -0.3,
+      "brecha_pct": 4.47
+    },
+    {
+      "fecha": "2024-04-30",
+      "oficial_minorista": 920.57,
+      "oficial_mayorista": 876.75,
+      "var_diaria_pct": 0.54,
+      "brecha_pct": 5.0
+    },
+    {
+      "fecha": "2024-05-02",
+      "oficial_minorista": 918.05,
+      "oficial_mayorista": 878.25,
+      "var_diaria_pct": -0.27,
+      "brecha_pct": 4.53
+    },
+    {
+      "fecha": "2024-05-03",
+      "oficial_minorista": 921.34,
+      "oficial_mayorista": 878.75,
+      "var_diaria_pct": 0.36,
+      "brecha_pct": 4.85
+    },
+    {
+      "fecha": "2024-05-06",
+      "oficial_minorista": 923.56,
+      "oficial_mayorista": 880.25,
+      "var_diaria_pct": 0.24,
+      "brecha_pct": 4.92
+    },
+    {
+      "fecha": "2024-05-07",
+      "oficial_minorista": 922.38,
+      "oficial_mayorista": 880.75,
+      "var_diaria_pct": -0.13,
+      "brecha_pct": 4.73
+    },
+    {
+      "fecha": "2024-05-08",
+      "oficial_minorista": 923.05,
+      "oficial_mayorista": 881.75,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 4.68
+    },
+    {
+      "fecha": "2024-05-09",
+      "oficial_minorista": 924.06,
+      "oficial_mayorista": 882.25,
+      "var_diaria_pct": 0.11,
+      "brecha_pct": 4.74
+    },
+    {
+      "fecha": "2024-05-10",
+      "oficial_minorista": 922.24,
+      "oficial_mayorista": 882.75,
+      "var_diaria_pct": -0.2,
+      "brecha_pct": 4.47
+    },
+    {
+      "fecha": "2024-05-13",
+      "oficial_minorista": 922.93,
+      "oficial_mayorista": 884.25,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 4.37
+    },
+    {
+      "fecha": "2024-05-14",
+      "oficial_minorista": 926.01,
+      "oficial_mayorista": 885.25,
+      "var_diaria_pct": 0.33,
+      "brecha_pct": 4.6
+    },
+    {
+      "fecha": "2024-05-15",
+      "oficial_minorista": 928.68,
+      "oficial_mayorista": 885.75,
+      "var_diaria_pct": 0.29,
+      "brecha_pct": 4.85
+    },
+    {
+      "fecha": "2024-05-16",
+      "oficial_minorista": 928.45,
+      "oficial_mayorista": 886.25,
+      "var_diaria_pct": -0.02,
+      "brecha_pct": 4.76
+    },
+    {
+      "fecha": "2024-05-17",
+      "oficial_minorista": 927.58,
+      "oficial_mayorista": 886.75,
+      "var_diaria_pct": -0.09,
+      "brecha_pct": 4.6
+    },
+    {
+      "fecha": "2024-05-20",
+      "oficial_minorista": 927.13,
+      "oficial_mayorista": 888.75,
+      "var_diaria_pct": -0.05,
+      "brecha_pct": 4.32
+    },
+    {
+      "fecha": "2024-05-21",
+      "oficial_minorista": 927.39,
+      "oficial_mayorista": 889.25,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 4.29
+    },
+    {
+      "fecha": "2024-05-22",
+      "oficial_minorista": 929.52,
+      "oficial_mayorista": 889.75,
+      "var_diaria_pct": 0.23,
+      "brecha_pct": 4.47
+    },
+    {
+      "fecha": "2024-05-23",
+      "oficial_minorista": 929.26,
+      "oficial_mayorista": 890.25,
+      "var_diaria_pct": -0.03,
+      "brecha_pct": 4.38
+    },
+    {
+      "fecha": "2024-05-24",
+      "oficial_minorista": 931.78,
+      "oficial_mayorista": 890.75,
+      "var_diaria_pct": 0.27,
+      "brecha_pct": 4.61
+    },
+    {
+      "fecha": "2024-05-27",
+      "oficial_minorista": 933.75,
+      "oficial_mayorista": 892.75,
+      "var_diaria_pct": 0.21,
+      "brecha_pct": 4.59
+    },
+    {
+      "fecha": "2024-05-28",
+      "oficial_minorista": 933.13,
+      "oficial_mayorista": 893.25,
+      "var_diaria_pct": -0.07,
+      "brecha_pct": 4.46
+    },
+    {
+      "fecha": "2024-05-29",
+      "oficial_minorista": 933.36,
+      "oficial_mayorista": 893.75,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 4.43
+    },
+    {
+      "fecha": "2024-05-30",
+      "oficial_minorista": 934.62,
+      "oficial_mayorista": 894.25,
+      "var_diaria_pct": 0.13,
+      "brecha_pct": 4.51
+    },
+    {
+      "fecha": "2024-05-31",
+      "oficial_minorista": 933.76,
+      "oficial_mayorista": 895.25,
+      "var_diaria_pct": -0.09,
+      "brecha_pct": 4.3
+    },
+    {
+      "fecha": "2024-06-03",
+      "oficial_minorista": 937.66,
+      "oficial_mayorista": 896.42,
+      "var_diaria_pct": 0.42,
+      "brecha_pct": 4.6
+    },
+    {
+      "fecha": "2024-06-04",
+      "oficial_minorista": 935.68,
+      "oficial_mayorista": 896.92,
+      "var_diaria_pct": -0.21,
+      "brecha_pct": 4.32
+    },
+    {
+      "fecha": "2024-06-05",
+      "oficial_minorista": 938.14,
+      "oficial_mayorista": 898.25,
+      "var_diaria_pct": 0.26,
+      "brecha_pct": 4.44
+    },
+    {
+      "fecha": "2024-06-06",
+      "oficial_minorista": 936.71,
+      "oficial_mayorista": 898.5,
+      "var_diaria_pct": -0.15,
+      "brecha_pct": 4.25
+    },
+    {
+      "fecha": "2024-06-07",
+      "oficial_minorista": 939.07,
+      "oficial_mayorista": 899.08,
+      "var_diaria_pct": 0.25,
+      "brecha_pct": 4.45
+    },
+    {
+      "fecha": "2024-06-10",
+      "oficial_minorista": 940.56,
+      "oficial_mayorista": 901.17,
+      "var_diaria_pct": 0.16,
+      "brecha_pct": 4.37
+    },
+    {
+      "fecha": "2024-06-11",
+      "oficial_minorista": 938.37,
+      "oficial_mayorista": 902.17,
+      "var_diaria_pct": -0.23,
+      "brecha_pct": 4.01
+    },
+    {
+      "fecha": "2024-06-12",
+      "oficial_minorista": 936.54,
+      "oficial_mayorista": 902.25,
+      "var_diaria_pct": -0.2,
+      "brecha_pct": 3.8
+    },
+    {
+      "fecha": "2024-06-13",
+      "oficial_minorista": 941.61,
+      "oficial_mayorista": 902.58,
+      "var_diaria_pct": 0.54,
+      "brecha_pct": 4.32
+    },
+    {
+      "fecha": "2024-06-14",
+      "oficial_minorista": 941.93,
+      "oficial_mayorista": 902.67,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 4.35
+    },
+    {
+      "fecha": "2024-06-18",
+      "oficial_minorista": 943.66,
+      "oficial_mayorista": 905.42,
+      "var_diaria_pct": 0.18,
+      "brecha_pct": 4.22
+    },
+    {
+      "fecha": "2024-06-19",
+      "oficial_minorista": 944.93,
+      "oficial_mayorista": 906.0,
+      "var_diaria_pct": 0.13,
+      "brecha_pct": 4.3
+    },
+    {
+      "fecha": "2024-06-24",
+      "oficial_minorista": 947.74,
+      "oficial_mayorista": 909.08,
+      "var_diaria_pct": 0.3,
+      "brecha_pct": 4.25
+    },
+    {
+      "fecha": "2024-06-25",
+      "oficial_minorista": 948.55,
+      "oficial_mayorista": 909.67,
+      "var_diaria_pct": 0.09,
+      "brecha_pct": 4.27
+    },
+    {
+      "fecha": "2024-06-26",
+      "oficial_minorista": 947.21,
+      "oficial_mayorista": 910.75,
+      "var_diaria_pct": -0.14,
+      "brecha_pct": 4.0
+    },
+    {
+      "fecha": "2024-06-27",
+      "oficial_minorista": 948.68,
+      "oficial_mayorista": 911.58,
+      "var_diaria_pct": 0.16,
+      "brecha_pct": 4.07
+    },
+    {
+      "fecha": "2024-06-28",
+      "oficial_minorista": 950.42,
+      "oficial_mayorista": 911.75,
+      "var_diaria_pct": 0.18,
+      "brecha_pct": 4.24
+    },
+    {
+      "fecha": "2024-07-01",
+      "oficial_minorista": 953.75,
+      "oficial_mayorista": 914.5,
+      "var_diaria_pct": 0.35,
+      "brecha_pct": 4.29
+    },
+    {
+      "fecha": "2024-07-02",
+      "oficial_minorista": 953.98,
+      "oficial_mayorista": 915.17,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 4.24
+    },
+    {
+      "fecha": "2024-07-03",
+      "oficial_minorista": 954.1,
+      "oficial_mayorista": 915.67,
+      "var_diaria_pct": 0.01,
+      "brecha_pct": 4.2
+    },
+    {
+      "fecha": "2024-07-04",
+      "oficial_minorista": 951.95,
+      "oficial_mayorista": 915.92,
+      "var_diaria_pct": -0.23,
+      "brecha_pct": 3.93
+    },
+    {
+      "fecha": "2024-07-05",
+      "oficial_minorista": 956.02,
+      "oficial_mayorista": 918.25,
+      "var_diaria_pct": 0.43,
+      "brecha_pct": 4.11
+    },
+    {
+      "fecha": "2024-07-08",
+      "oficial_minorista": 958.36,
+      "oficial_mayorista": 918.92,
+      "var_diaria_pct": 0.24,
+      "brecha_pct": 4.29
+    },
+    {
+      "fecha": "2024-07-10",
+      "oficial_minorista": 957.91,
+      "oficial_mayorista": 919.83,
+      "var_diaria_pct": -0.05,
+      "brecha_pct": 4.14
+    },
+    {
+      "fecha": "2024-07-11",
+      "oficial_minorista": 956.91,
+      "oficial_mayorista": 920.5,
+      "var_diaria_pct": -0.1,
+      "brecha_pct": 3.96
+    },
+    {
+      "fecha": "2024-07-12",
+      "oficial_minorista": 959.99,
+      "oficial_mayorista": 921.75,
+      "var_diaria_pct": 0.32,
+      "brecha_pct": 4.15
+    },
+    {
+      "fecha": "2024-07-15",
+      "oficial_minorista": 958.1,
+      "oficial_mayorista": 922.92,
+      "var_diaria_pct": -0.2,
+      "brecha_pct": 3.81
+    },
+    {
+      "fecha": "2024-07-16",
+      "oficial_minorista": 960.89,
+      "oficial_mayorista": 923.5,
+      "var_diaria_pct": 0.29,
+      "brecha_pct": 4.05
+    },
+    {
+      "fecha": "2024-07-17",
+      "oficial_minorista": 961.92,
+      "oficial_mayorista": 923.83,
+      "var_diaria_pct": 0.11,
+      "brecha_pct": 4.12
+    },
+    {
+      "fecha": "2024-07-18",
+      "oficial_minorista": 962.11,
+      "oficial_mayorista": 924.75,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 4.04
+    },
+    {
+      "fecha": "2024-07-19",
+      "oficial_minorista": 963.13,
+      "oficial_mayorista": 926.75,
+      "var_diaria_pct": 0.11,
+      "brecha_pct": 3.93
+    },
+    {
+      "fecha": "2024-07-22",
+      "oficial_minorista": 966.23,
+      "oficial_mayorista": 927.08,
+      "var_diaria_pct": 0.32,
+      "brecha_pct": 4.22
+    },
+    {
+      "fecha": "2024-07-23",
+      "oficial_minorista": 964.39,
+      "oficial_mayorista": 927.33,
+      "var_diaria_pct": -0.19,
+      "brecha_pct": 4.0
+    },
+    {
+      "fecha": "2024-07-24",
+      "oficial_minorista": 967.66,
+      "oficial_mayorista": 928.67,
+      "var_diaria_pct": 0.34,
+      "brecha_pct": 4.2
+    },
+    {
+      "fecha": "2024-07-25",
+      "oficial_minorista": 968.41,
+      "oficial_mayorista": 929.17,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 4.22
+    },
+    {
+      "fecha": "2024-07-26",
+      "oficial_minorista": 969.05,
+      "oficial_mayorista": 931.58,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 4.02
+    },
+    {
+      "fecha": "2024-07-29",
+      "oficial_minorista": 970.8,
+      "oficial_mayorista": 931.75,
+      "var_diaria_pct": 0.18,
+      "brecha_pct": 4.19
+    },
+    {
+      "fecha": "2024-07-30",
+      "oficial_minorista": 971.07,
+      "oficial_mayorista": 932.25,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 4.16
+    },
+    {
+      "fecha": "2024-07-31",
+      "oficial_minorista": 970.88,
+      "oficial_mayorista": 932.75,
+      "var_diaria_pct": -0.02,
+      "brecha_pct": 4.09
+    },
+    {
+      "fecha": "2024-08-01",
+      "oficial_minorista": 971.5,
+      "oficial_mayorista": 933.42,
+      "var_diaria_pct": 0.06,
+      "brecha_pct": 4.08
+    },
+    {
+      "fecha": "2024-08-02",
+      "oficial_minorista": 972.41,
+      "oficial_mayorista": 935.08,
+      "var_diaria_pct": 0.09,
+      "brecha_pct": 3.99
+    },
+    {
+      "fecha": "2024-08-05",
+      "oficial_minorista": 976.91,
+      "oficial_mayorista": 935.75,
+      "var_diaria_pct": 0.46,
+      "brecha_pct": 4.4
+    },
+    {
+      "fecha": "2024-08-06",
+      "oficial_minorista": 977.15,
+      "oficial_mayorista": 936.5,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 4.34
+    },
+    {
+      "fecha": "2024-08-07",
+      "oficial_minorista": 977.44,
+      "oficial_mayorista": 937.08,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 4.31
+    },
+    {
+      "fecha": "2024-08-08",
+      "oficial_minorista": 977.03,
+      "oficial_mayorista": 937.58,
+      "var_diaria_pct": -0.04,
+      "brecha_pct": 4.21
+    },
+    {
+      "fecha": "2024-08-09",
+      "oficial_minorista": 980.75,
+      "oficial_mayorista": 939.67,
+      "var_diaria_pct": 0.38,
+      "brecha_pct": 4.37
+    },
+    {
+      "fecha": "2024-08-12",
+      "oficial_minorista": 981.39,
+      "oficial_mayorista": 939.83,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 4.42
+    },
+    {
+      "fecha": "2024-08-13",
+      "oficial_minorista": 981.39,
+      "oficial_mayorista": 940.33,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 4.37
+    },
+    {
+      "fecha": "2024-08-14",
+      "oficial_minorista": 979.34,
+      "oficial_mayorista": 941.67,
+      "var_diaria_pct": -0.21,
+      "brecha_pct": 4.0
+    },
+    {
+      "fecha": "2024-08-15",
+      "oficial_minorista": 980.77,
+      "oficial_mayorista": 942.0,
+      "var_diaria_pct": 0.15,
+      "brecha_pct": 4.12
+    },
+    {
+      "fecha": "2024-08-16",
+      "oficial_minorista": 982.5,
+      "oficial_mayorista": 944.0,
+      "var_diaria_pct": 0.18,
+      "brecha_pct": 4.08
+    },
+    {
+      "fecha": "2024-08-19",
+      "oficial_minorista": 983.01,
+      "oficial_mayorista": 944.33,
+      "var_diaria_pct": 0.05,
+      "brecha_pct": 4.1
+    },
+    {
+      "fecha": "2024-08-20",
+      "oficial_minorista": 983.03,
+      "oficial_mayorista": 944.83,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 4.04
+    },
+    {
+      "fecha": "2024-08-21",
+      "oficial_minorista": 983.64,
+      "oficial_mayorista": 945.33,
+      "var_diaria_pct": 0.06,
+      "brecha_pct": 4.05
+    },
+    {
+      "fecha": "2024-08-22",
+      "oficial_minorista": 984.2,
+      "oficial_mayorista": 946.25,
+      "var_diaria_pct": 0.06,
+      "brecha_pct": 4.01
+    },
+    {
+      "fecha": "2024-08-23",
+      "oficial_minorista": 986.05,
+      "oficial_mayorista": 948.17,
+      "var_diaria_pct": 0.19,
+      "brecha_pct": 4.0
+    },
+    {
+      "fecha": "2024-08-26",
+      "oficial_minorista": 985.24,
+      "oficial_mayorista": 949.08,
+      "var_diaria_pct": -0.08,
+      "brecha_pct": 3.81
+    },
+    {
+      "fecha": "2024-08-27",
+      "oficial_minorista": 988.1,
+      "oficial_mayorista": 949.75,
+      "var_diaria_pct": 0.29,
+      "brecha_pct": 4.04
+    },
+    {
+      "fecha": "2024-08-28",
+      "oficial_minorista": 988.63,
+      "oficial_mayorista": 950.08,
+      "var_diaria_pct": 0.05,
+      "brecha_pct": 4.06
+    },
+    {
+      "fecha": "2024-08-29",
+      "oficial_minorista": 988.06,
+      "oficial_mayorista": 950.67,
+      "var_diaria_pct": -0.06,
+      "brecha_pct": 3.93
+    },
+    {
+      "fecha": "2024-08-30",
+      "oficial_minorista": 991.42,
+      "oficial_mayorista": 952.83,
+      "var_diaria_pct": 0.34,
+      "brecha_pct": 4.05
+    },
+    {
+      "fecha": "2024-09-02",
+      "oficial_minorista": 990.79,
+      "oficial_mayorista": 952.75,
+      "var_diaria_pct": -0.06,
+      "brecha_pct": 3.99
+    },
+    {
+      "fecha": "2024-09-03",
+      "oficial_minorista": 991.12,
+      "oficial_mayorista": 954.17,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 3.87
+    },
+    {
+      "fecha": "2024-09-04",
+      "oficial_minorista": 990.97,
+      "oficial_mayorista": 954.5,
+      "var_diaria_pct": -0.02,
+      "brecha_pct": 3.82
+    },
+    {
+      "fecha": "2024-09-05",
+      "oficial_minorista": 991.8,
+      "oficial_mayorista": 954.92,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 3.86
+    },
+    {
+      "fecha": "2024-09-06",
+      "oficial_minorista": 990.31,
+      "oficial_mayorista": 957.17,
+      "var_diaria_pct": -0.15,
+      "brecha_pct": 3.46
+    },
+    {
+      "fecha": "2024-09-09",
+      "oficial_minorista": 993.34,
+      "oficial_mayorista": 957.75,
+      "var_diaria_pct": 0.31,
+      "brecha_pct": 3.72
+    },
+    {
+      "fecha": "2024-09-10",
+      "oficial_minorista": 994.24,
+      "oficial_mayorista": 958.17,
+      "var_diaria_pct": 0.09,
+      "brecha_pct": 3.76
+    },
+    {
+      "fecha": "2024-09-11",
+      "oficial_minorista": 993.41,
+      "oficial_mayorista": 958.92,
+      "var_diaria_pct": -0.08,
+      "brecha_pct": 3.6
+    },
+    {
+      "fecha": "2024-09-12",
+      "oficial_minorista": 994.61,
+      "oficial_mayorista": 959.67,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 3.64
+    },
+    {
+      "fecha": "2024-09-13",
+      "oficial_minorista": 995.57,
+      "oficial_mayorista": 961.75,
+      "var_diaria_pct": 0.1,
+      "brecha_pct": 3.52
+    },
+    {
+      "fecha": "2024-09-16",
+      "oficial_minorista": 995.73,
+      "oficial_mayorista": 962.08,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 3.5
+    },
+    {
+      "fecha": "2024-09-17",
+      "oficial_minorista": 995.63,
+      "oficial_mayorista": 962.42,
+      "var_diaria_pct": -0.01,
+      "brecha_pct": 3.45
+    },
+    {
+      "fecha": "2024-09-18",
+      "oficial_minorista": 994.74,
+      "oficial_mayorista": 963.33,
+      "var_diaria_pct": -0.09,
+      "brecha_pct": 3.26
+    },
+    {
+      "fecha": "2024-09-19",
+      "oficial_minorista": 997.12,
+      "oficial_mayorista": 963.75,
+      "var_diaria_pct": 0.24,
+      "brecha_pct": 3.46
+    },
+    {
+      "fecha": "2024-09-20",
+      "oficial_minorista": 1000.01,
+      "oficial_mayorista": 965.75,
+      "var_diaria_pct": 0.29,
+      "brecha_pct": 3.55
+    },
+    {
+      "fecha": "2024-09-23",
+      "oficial_minorista": 1000.26,
+      "oficial_mayorista": 966.33,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 3.51
+    },
+    {
+      "fecha": "2024-09-24",
+      "oficial_minorista": 1000.95,
+      "oficial_mayorista": 966.75,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 3.54
+    },
+    {
+      "fecha": "2024-09-25",
+      "oficial_minorista": 1003.09,
+      "oficial_mayorista": 967.92,
+      "var_diaria_pct": 0.21,
+      "brecha_pct": 3.63
+    },
+    {
+      "fecha": "2024-09-26",
+      "oficial_minorista": 1003.64,
+      "oficial_mayorista": 968.75,
+      "var_diaria_pct": 0.05,
+      "brecha_pct": 3.6
+    },
+    {
+      "fecha": "2024-09-27",
+      "oficial_minorista": 1004.1,
+      "oficial_mayorista": 970.58,
+      "var_diaria_pct": 0.05,
+      "brecha_pct": 3.45
+    },
+    {
+      "fecha": "2024-09-30",
+      "oficial_minorista": 1004.94,
+      "oficial_mayorista": 970.92,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 3.5
+    },
+    {
+      "fecha": "2024-10-01",
+      "oficial_minorista": 1005.53,
+      "oficial_mayorista": 971.25,
+      "var_diaria_pct": 0.06,
+      "brecha_pct": 3.53
+    },
+    {
+      "fecha": "2024-10-02",
+      "oficial_minorista": 1006.48,
+      "oficial_mayorista": 971.75,
+      "var_diaria_pct": 0.09,
+      "brecha_pct": 3.57
+    },
+    {
+      "fecha": "2024-10-03",
+      "oficial_minorista": 1006.78,
+      "oficial_mayorista": 972.75,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 3.5
+    },
+    {
+      "fecha": "2024-10-04",
+      "oficial_minorista": 1006.75,
+      "oficial_mayorista": 974.83,
+      "var_diaria_pct": -0.0,
+      "brecha_pct": 3.27
+    },
+    {
+      "fecha": "2024-10-07",
+      "oficial_minorista": 1008.7,
+      "oficial_mayorista": 975.5,
+      "var_diaria_pct": 0.19,
+      "brecha_pct": 3.4
+    },
+    {
+      "fecha": "2024-10-08",
+      "oficial_minorista": 1009.75,
+      "oficial_mayorista": 975.92,
+      "var_diaria_pct": 0.1,
+      "brecha_pct": 3.47
+    },
+    {
+      "fecha": "2024-10-09",
+      "oficial_minorista": 1009.76,
+      "oficial_mayorista": 976.25,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 3.43
+    },
+    {
+      "fecha": "2024-10-10",
+      "oficial_minorista": 1011.27,
+      "oficial_mayorista": 979.42,
+      "var_diaria_pct": 0.15,
+      "brecha_pct": 3.25
+    },
+    {
+      "fecha": "2024-10-14",
+      "oficial_minorista": 1011.22,
+      "oficial_mayorista": 980.17,
+      "var_diaria_pct": -0.0,
+      "brecha_pct": 3.17
+    },
+    {
+      "fecha": "2024-10-15",
+      "oficial_minorista": 1012.18,
+      "oficial_mayorista": 980.58,
+      "var_diaria_pct": 0.09,
+      "brecha_pct": 3.22
+    },
+    {
+      "fecha": "2024-10-16",
+      "oficial_minorista": 1011.85,
+      "oficial_mayorista": 981.58,
+      "var_diaria_pct": -0.03,
+      "brecha_pct": 3.08
+    },
+    {
+      "fecha": "2024-10-17",
+      "oficial_minorista": 1012.92,
+      "oficial_mayorista": 981.75,
+      "var_diaria_pct": 0.11,
+      "brecha_pct": 3.17
+    },
+    {
+      "fecha": "2024-10-18",
+      "oficial_minorista": 1014.42,
+      "oficial_mayorista": 983.83,
+      "var_diaria_pct": 0.15,
+      "brecha_pct": 3.11
+    },
+    {
+      "fecha": "2024-10-21",
+      "oficial_minorista": 1018.86,
+      "oficial_mayorista": 984.42,
+      "var_diaria_pct": 0.44,
+      "brecha_pct": 3.5
+    },
+    {
+      "fecha": "2024-10-22",
+      "oficial_minorista": 1015.3,
+      "oficial_mayorista": 984.83,
+      "var_diaria_pct": -0.35,
+      "brecha_pct": 3.09
+    },
+    {
+      "fecha": "2024-10-23",
+      "oficial_minorista": 1015.43,
+      "oficial_mayorista": 985.92,
+      "var_diaria_pct": 0.01,
+      "brecha_pct": 2.99
+    },
+    {
+      "fecha": "2024-10-24",
+      "oficial_minorista": 1015.68,
+      "oficial_mayorista": 986.33,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 2.98
+    },
+    {
+      "fecha": "2024-10-25",
+      "oficial_minorista": 1018.2,
+      "oficial_mayorista": 988.33,
+      "var_diaria_pct": 0.25,
+      "brecha_pct": 3.02
+    },
+    {
+      "fecha": "2024-10-28",
+      "oficial_minorista": 1018.83,
+      "oficial_mayorista": 988.83,
+      "var_diaria_pct": 0.06,
+      "brecha_pct": 3.03
+    },
+    {
+      "fecha": "2024-10-29",
+      "oficial_minorista": 1019.74,
+      "oficial_mayorista": 989.25,
+      "var_diaria_pct": 0.09,
+      "brecha_pct": 3.08
+    },
+    {
+      "fecha": "2024-10-30",
+      "oficial_minorista": 1020.01,
+      "oficial_mayorista": 990.25,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 3.01
+    },
+    {
+      "fecha": "2024-10-31",
+      "oficial_minorista": 1020.75,
+      "oficial_mayorista": 990.75,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 3.03
+    },
+    {
+      "fecha": "2024-11-01",
+      "oficial_minorista": 1022.75,
+      "oficial_mayorista": 992.75,
+      "var_diaria_pct": 0.2,
+      "brecha_pct": 3.02
+    },
+    {
+      "fecha": "2024-11-04",
+      "oficial_minorista": 1022.93,
+      "oficial_mayorista": 993.33,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 2.98
+    },
+    {
+      "fecha": "2024-11-05",
+      "oficial_minorista": 1023.7,
+      "oficial_mayorista": 994.75,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 2.91
+    },
+    {
+      "fecha": "2024-11-07",
+      "oficial_minorista": 1026.6,
+      "oficial_mayorista": 995.33,
+      "var_diaria_pct": 0.28,
+      "brecha_pct": 3.14
+    },
+    {
+      "fecha": "2024-11-08",
+      "oficial_minorista": 1025.88,
+      "oficial_mayorista": 997.25,
+      "var_diaria_pct": -0.07,
+      "brecha_pct": 2.87
+    },
+    {
+      "fecha": "2024-11-11",
+      "oficial_minorista": 1026.73,
+      "oficial_mayorista": 997.75,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 2.9
+    },
+    {
+      "fecha": "2024-11-12",
+      "oficial_minorista": 1028.0,
+      "oficial_mayorista": 998.75,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 2.93
+    },
+    {
+      "fecha": "2024-11-13",
+      "oficial_minorista": 1028.99,
+      "oficial_mayorista": 999.25,
+      "var_diaria_pct": 0.1,
+      "brecha_pct": 2.98
+    },
+    {
+      "fecha": "2024-11-14",
+      "oficial_minorista": 1029.18,
+      "oficial_mayorista": 999.75,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 2.94
+    },
+    {
+      "fecha": "2024-11-15",
+      "oficial_minorista": 1030.07,
+      "oficial_mayorista": 1002.75,
+      "var_diaria_pct": 0.09,
+      "brecha_pct": 2.72
+    },
+    {
+      "fecha": "2024-11-19",
+      "oficial_minorista": 1030.84,
+      "oficial_mayorista": 1003.25,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 2.75
+    },
+    {
+      "fecha": "2024-11-20",
+      "oficial_minorista": 1031.66,
+      "oficial_mayorista": 1003.75,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 2.78
+    },
+    {
+      "fecha": "2024-11-21",
+      "oficial_minorista": 1033.33,
+      "oficial_mayorista": 1004.75,
+      "var_diaria_pct": 0.16,
+      "brecha_pct": 2.84
+    },
+    {
+      "fecha": "2024-11-22",
+      "oficial_minorista": 1034.98,
+      "oficial_mayorista": 1006.75,
+      "var_diaria_pct": 0.16,
+      "brecha_pct": 2.8
+    },
+    {
+      "fecha": "2024-11-25",
+      "oficial_minorista": 1037.08,
+      "oficial_mayorista": 1007.25,
+      "var_diaria_pct": 0.2,
+      "brecha_pct": 2.96
+    },
+    {
+      "fecha": "2024-11-26",
+      "oficial_minorista": 1037.67,
+      "oficial_mayorista": 1007.75,
+      "var_diaria_pct": 0.06,
+      "brecha_pct": 2.97
+    },
+    {
+      "fecha": "2024-11-27",
+      "oficial_minorista": 1036.96,
+      "oficial_mayorista": 1008.75,
+      "var_diaria_pct": -0.07,
+      "brecha_pct": 2.8
+    },
+    {
+      "fecha": "2024-11-28",
+      "oficial_minorista": 1037.24,
+      "oficial_mayorista": 1009.25,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 2.77
+    },
+    {
+      "fecha": "2024-11-29",
+      "oficial_minorista": 1040.27,
+      "oficial_mayorista": 1011.75,
+      "var_diaria_pct": 0.29,
+      "brecha_pct": 2.82
+    },
+    {
+      "fecha": "2024-12-02",
+      "oficial_minorista": 1041.73,
+      "oficial_mayorista": 1011.92,
+      "var_diaria_pct": 0.14,
+      "brecha_pct": 2.95
+    },
+    {
+      "fecha": "2024-12-03",
+      "oficial_minorista": 1042.35,
+      "oficial_mayorista": 1013.17,
+      "var_diaria_pct": 0.06,
+      "brecha_pct": 2.88
+    },
+    {
+      "fecha": "2024-12-04",
+      "oficial_minorista": 1042.18,
+      "oficial_mayorista": 1013.25,
+      "var_diaria_pct": -0.02,
+      "brecha_pct": 2.86
+    },
+    {
+      "fecha": "2024-12-05",
+      "oficial_minorista": 1043.32,
+      "oficial_mayorista": 1013.83,
+      "var_diaria_pct": 0.11,
+      "brecha_pct": 2.91
+    },
+    {
+      "fecha": "2024-12-06",
+      "oficial_minorista": 1044.61,
+      "oficial_mayorista": 1015.75,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 2.84
+    },
+    {
+      "fecha": "2024-12-09",
+      "oficial_minorista": 1045.92,
+      "oficial_mayorista": 1016.75,
+      "var_diaria_pct": 0.13,
+      "brecha_pct": 2.87
+    },
+    {
+      "fecha": "2024-12-10",
+      "oficial_minorista": 1047.55,
+      "oficial_mayorista": 1017.25,
+      "var_diaria_pct": 0.16,
+      "brecha_pct": 2.98
+    },
+    {
+      "fecha": "2024-12-11",
+      "oficial_minorista": 1047.12,
+      "oficial_mayorista": 1017.75,
+      "var_diaria_pct": -0.04,
+      "brecha_pct": 2.89
+    },
+    {
+      "fecha": "2024-12-12",
+      "oficial_minorista": 1048.68,
+      "oficial_mayorista": 1018.75,
+      "var_diaria_pct": 0.15,
+      "brecha_pct": 2.94
+    },
+    {
+      "fecha": "2024-12-13",
+      "oficial_minorista": 1048.71,
+      "oficial_mayorista": 1020.75,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 2.74
+    },
+    {
+      "fecha": "2024-12-16",
+      "oficial_minorista": 1049.93,
+      "oficial_mayorista": 1021.25,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 2.81
+    },
+    {
+      "fecha": "2024-12-17",
+      "oficial_minorista": 1049.58,
+      "oficial_mayorista": 1021.83,
+      "var_diaria_pct": -0.03,
+      "brecha_pct": 2.72
+    },
+    {
+      "fecha": "2024-12-18",
+      "oficial_minorista": 1050.56,
+      "oficial_mayorista": 1022.75,
+      "var_diaria_pct": 0.09,
+      "brecha_pct": 2.72
+    },
+    {
+      "fecha": "2024-12-19",
+      "oficial_minorista": 1051.66,
+      "oficial_mayorista": 1023.25,
+      "var_diaria_pct": 0.1,
+      "brecha_pct": 2.78
+    },
+    {
+      "fecha": "2024-12-20",
+      "oficial_minorista": 1054.27,
+      "oficial_mayorista": 1025.42,
+      "var_diaria_pct": 0.25,
+      "brecha_pct": 2.81
+    },
+    {
+      "fecha": "2024-12-23",
+      "oficial_minorista": 1055.07,
+      "oficial_mayorista": 1027.75,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 2.66
+    },
+    {
+      "fecha": "2024-12-26",
+      "oficial_minorista": 1055.82,
+      "oficial_mayorista": 1029.0,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 2.61
+    },
+    {
+      "fecha": "2024-12-27",
+      "oficial_minorista": 1057.97,
+      "oficial_mayorista": 1030.5,
+      "var_diaria_pct": 0.2,
+      "brecha_pct": 2.67
+    },
+    {
+      "fecha": "2024-12-30",
+      "oficial_minorista": 1060.28,
+      "oficial_mayorista": 1032.5,
+      "var_diaria_pct": 0.22,
+      "brecha_pct": 2.69
+    },
+    {
+      "fecha": "2025-01-02",
+      "oficial_minorista": 1061.83,
+      "oficial_mayorista": 1032.75,
+      "var_diaria_pct": 0.15,
+      "brecha_pct": 2.82
+    },
+    {
+      "fecha": "2025-01-03",
+      "oficial_minorista": 1062.8,
+      "oficial_mayorista": 1034.75,
+      "var_diaria_pct": 0.09,
+      "brecha_pct": 2.71
+    },
+    {
+      "fecha": "2025-01-06",
+      "oficial_minorista": 1064.95,
+      "oficial_mayorista": 1035.75,
+      "var_diaria_pct": 0.2,
+      "brecha_pct": 2.82
+    },
+    {
+      "fecha": "2025-01-07",
+      "oficial_minorista": 1068.57,
+      "oficial_mayorista": 1036.25,
+      "var_diaria_pct": 0.34,
+      "brecha_pct": 3.12
+    },
+    {
+      "fecha": "2025-01-08",
+      "oficial_minorista": 1065.62,
+      "oficial_mayorista": 1036.75,
+      "var_diaria_pct": -0.28,
+      "brecha_pct": 2.78
+    },
+    {
+      "fecha": "2025-01-09",
+      "oficial_minorista": 1065.68,
+      "oficial_mayorista": 1037.75,
+      "var_diaria_pct": 0.01,
+      "brecha_pct": 2.69
+    },
+    {
+      "fecha": "2025-01-10",
+      "oficial_minorista": 1066.34,
+      "oficial_mayorista": 1039.75,
+      "var_diaria_pct": 0.06,
+      "brecha_pct": 2.56
+    },
+    {
+      "fecha": "2025-01-13",
+      "oficial_minorista": 1067.44,
+      "oficial_mayorista": 1040.25,
+      "var_diaria_pct": 0.1,
+      "brecha_pct": 2.61
+    },
+    {
+      "fecha": "2025-01-14",
+      "oficial_minorista": 1068.04,
+      "oficial_mayorista": 1041.25,
+      "var_diaria_pct": 0.06,
+      "brecha_pct": 2.57
+    },
+    {
+      "fecha": "2025-01-15",
+      "oficial_minorista": 1068.86,
+      "oficial_mayorista": 1041.75,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 2.6
+    },
+    {
+      "fecha": "2025-01-16",
+      "oficial_minorista": 1069.69,
+      "oficial_mayorista": 1042.25,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 2.63
+    },
+    {
+      "fecha": "2025-01-17",
+      "oficial_minorista": 1069.88,
+      "oficial_mayorista": 1044.5,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 2.43
+    },
+    {
+      "fecha": "2025-01-20",
+      "oficial_minorista": 1071.0,
+      "oficial_mayorista": 1045.25,
+      "var_diaria_pct": 0.1,
+      "brecha_pct": 2.46
+    },
+    {
+      "fecha": "2025-01-21",
+      "oficial_minorista": 1071.71,
+      "oficial_mayorista": 1045.92,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 2.47
+    },
+    {
+      "fecha": "2025-01-22",
+      "oficial_minorista": 1072.14,
+      "oficial_mayorista": 1047.25,
+      "var_diaria_pct": 0.04,
+      "brecha_pct": 2.38
+    },
+    {
+      "fecha": "2025-01-23",
+      "oficial_minorista": 1074.87,
+      "oficial_mayorista": 1047.67,
+      "var_diaria_pct": 0.25,
+      "brecha_pct": 2.6
+    },
+    {
+      "fecha": "2025-01-24",
+      "oficial_minorista": 1075.78,
+      "oficial_mayorista": 1049.58,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 2.5
+    },
+    {
+      "fecha": "2025-01-27",
+      "oficial_minorista": 1076.41,
+      "oficial_mayorista": 1050.5,
+      "var_diaria_pct": 0.06,
+      "brecha_pct": 2.47
+    },
+    {
+      "fecha": "2025-01-28",
+      "oficial_minorista": 1077.91,
+      "oficial_mayorista": 1050.92,
+      "var_diaria_pct": 0.14,
+      "brecha_pct": 2.57
+    },
+    {
+      "fecha": "2025-01-29",
+      "oficial_minorista": 1078.21,
+      "oficial_mayorista": 1051.58,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 2.53
+    },
+    {
+      "fecha": "2025-01-30",
+      "oficial_minorista": 1078.38,
+      "oficial_mayorista": 1052.5,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 2.46
+    },
+    {
+      "fecha": "2025-01-31",
+      "oficial_minorista": 1079.63,
+      "oficial_mayorista": 1053.5,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 2.48
+    },
+    {
+      "fecha": "2025-02-03",
+      "oficial_minorista": 1080.65,
+      "oficial_mayorista": 1053.92,
+      "var_diaria_pct": 0.09,
+      "brecha_pct": 2.54
+    },
+    {
+      "fecha": "2025-02-04",
+      "oficial_minorista": 1082.36,
+      "oficial_mayorista": 1054.25,
+      "var_diaria_pct": 0.16,
+      "brecha_pct": 2.67
+    },
+    {
+      "fecha": "2025-02-05",
+      "oficial_minorista": 1084.27,
+      "oficial_mayorista": 1054.71,
+      "var_diaria_pct": 0.18,
+      "brecha_pct": 2.8
+    },
+    {
+      "fecha": "2025-02-06",
+      "oficial_minorista": 1084.69,
+      "oficial_mayorista": 1054.88,
+      "var_diaria_pct": 0.04,
+      "brecha_pct": 2.83
+    },
+    {
+      "fecha": "2025-02-07",
+      "oficial_minorista": 1085.27,
+      "oficial_mayorista": 1055.92,
+      "var_diaria_pct": 0.05,
+      "brecha_pct": 2.78
+    },
+    {
+      "fecha": "2025-02-10",
+      "oficial_minorista": 1086.08,
+      "oficial_mayorista": 1056.38,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 2.81
+    },
+    {
+      "fecha": "2025-02-11",
+      "oficial_minorista": 1086.08,
+      "oficial_mayorista": 1056.62,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 2.79
+    },
+    {
+      "fecha": "2025-02-12",
+      "oficial_minorista": 1086.4,
+      "oficial_mayorista": 1056.88,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 2.79
+    },
+    {
+      "fecha": "2025-02-13",
+      "oficial_minorista": 1086.55,
+      "oficial_mayorista": 1057.46,
+      "var_diaria_pct": 0.01,
+      "brecha_pct": 2.75
+    },
+    {
+      "fecha": "2025-02-14",
+      "oficial_minorista": 1087.85,
+      "oficial_mayorista": 1058.5,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 2.77
+    },
+    {
+      "fecha": "2025-02-17",
+      "oficial_minorista": 1088.19,
+      "oficial_mayorista": 1059.08,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 2.75
+    },
+    {
+      "fecha": "2025-02-18",
+      "oficial_minorista": 1088.4,
+      "oficial_mayorista": 1059.17,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 2.76
+    },
+    {
+      "fecha": "2025-02-19",
+      "oficial_minorista": 1087.19,
+      "oficial_mayorista": 1059.38,
+      "var_diaria_pct": -0.11,
+      "brecha_pct": 2.63
+    },
+    {
+      "fecha": "2025-02-20",
+      "oficial_minorista": 1088.45,
+      "oficial_mayorista": 1059.88,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 2.7
+    },
+    {
+      "fecha": "2025-02-21",
+      "oficial_minorista": 1089.07,
+      "oficial_mayorista": 1060.88,
+      "var_diaria_pct": 0.06,
+      "brecha_pct": 2.66
+    },
+    {
+      "fecha": "2025-02-24",
+      "oficial_minorista": 1089.28,
+      "oficial_mayorista": 1061.12,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 2.65
+    },
+    {
+      "fecha": "2025-02-25",
+      "oficial_minorista": 1089.89,
+      "oficial_mayorista": 1061.62,
+      "var_diaria_pct": 0.06,
+      "brecha_pct": 2.66
+    },
+    {
+      "fecha": "2025-02-26",
+      "oficial_minorista": 1090.03,
+      "oficial_mayorista": 1061.88,
+      "var_diaria_pct": 0.01,
+      "brecha_pct": 2.65
+    },
+    {
+      "fecha": "2025-02-27",
+      "oficial_minorista": 1091.89,
+      "oficial_mayorista": 1062.38,
+      "var_diaria_pct": 0.17,
+      "brecha_pct": 2.78
+    },
+    {
+      "fecha": "2025-02-28",
+      "oficial_minorista": 1093.18,
+      "oficial_mayorista": 1064.38,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 2.71
+    },
+    {
+      "fecha": "2025-03-05",
+      "oficial_minorista": 1093.8,
+      "oficial_mayorista": 1064.38,
+      "var_diaria_pct": 0.06,
+      "brecha_pct": 2.76
+    },
+    {
+      "fecha": "2025-03-06",
+      "oficial_minorista": 1091.44,
+      "oficial_mayorista": 1064.62,
+      "var_diaria_pct": -0.22,
+      "brecha_pct": 2.52
+    },
+    {
+      "fecha": "2025-03-07",
+      "oficial_minorista": 1095.52,
+      "oficial_mayorista": 1066.04,
+      "var_diaria_pct": 0.37,
+      "brecha_pct": 2.77
+    },
+    {
+      "fecha": "2025-03-10",
+      "oficial_minorista": 1096.33,
+      "oficial_mayorista": 1066.33,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 2.81
+    },
+    {
+      "fecha": "2025-03-11",
+      "oficial_minorista": 1096.43,
+      "oficial_mayorista": 1066.67,
+      "var_diaria_pct": 0.01,
+      "brecha_pct": 2.79
+    },
+    {
+      "fecha": "2025-03-12",
+      "oficial_minorista": 1098.18,
+      "oficial_mayorista": 1066.88,
+      "var_diaria_pct": 0.16,
+      "brecha_pct": 2.93
+    },
+    {
+      "fecha": "2025-03-13",
+      "oficial_minorista": 1097.8,
+      "oficial_mayorista": 1067.12,
+      "var_diaria_pct": -0.03,
+      "brecha_pct": 2.87
+    },
+    {
+      "fecha": "2025-03-14",
+      "oficial_minorista": 1098.57,
+      "oficial_mayorista": 1068.54,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 2.81
+    },
+    {
+      "fecha": "2025-03-17",
+      "oficial_minorista": 1098.97,
+      "oficial_mayorista": 1068.92,
+      "var_diaria_pct": 0.04,
+      "brecha_pct": 2.81
+    },
+    {
+      "fecha": "2025-03-18",
+      "oficial_minorista": 1099.34,
+      "oficial_mayorista": 1069.12,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 2.83
+    },
+    {
+      "fecha": "2025-03-19",
+      "oficial_minorista": 1099.52,
+      "oficial_mayorista": 1069.62,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 2.79
+    },
+    {
+      "fecha": "2025-03-20",
+      "oficial_minorista": 1099.04,
+      "oficial_mayorista": 1069.83,
+      "var_diaria_pct": -0.04,
+      "brecha_pct": 2.73
+    },
+    {
+      "fecha": "2025-03-21",
+      "oficial_minorista": 1099.78,
+      "oficial_mayorista": 1071.33,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 2.66
+    },
+    {
+      "fecha": "2025-03-25",
+      "oficial_minorista": 1101.19,
+      "oficial_mayorista": 1071.58,
+      "var_diaria_pct": 0.13,
+      "brecha_pct": 2.76
+    },
+    {
+      "fecha": "2025-03-26",
+      "oficial_minorista": 1101.97,
+      "oficial_mayorista": 1072.08,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 2.79
+    },
+    {
+      "fecha": "2025-03-27",
+      "oficial_minorista": 1102.76,
+      "oficial_mayorista": 1072.29,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 2.84
+    },
+    {
+      "fecha": "2025-03-28",
+      "oficial_minorista": 1103.52,
+      "oficial_mayorista": 1073.38,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 2.81
+    },
+    {
+      "fecha": "2025-03-31",
+      "oficial_minorista": 1103.73,
+      "oficial_mayorista": 1073.88,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 2.78
+    },
+    {
+      "fecha": "2025-04-01",
+      "oficial_minorista": 1104.01,
+      "oficial_mayorista": 1074.54,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 2.74
+    },
+    {
+      "fecha": "2025-04-03",
+      "oficial_minorista": 1104.6,
+      "oficial_mayorista": 1074.83,
+      "var_diaria_pct": 0.05,
+      "brecha_pct": 2.77
+    },
+    {
+      "fecha": "2025-04-04",
+      "oficial_minorista": 1103.13,
+      "oficial_mayorista": 1075.88,
+      "var_diaria_pct": -0.13,
+      "brecha_pct": 2.53
+    },
+    {
+      "fecha": "2025-04-07",
+      "oficial_minorista": 1105.83,
+      "oficial_mayorista": 1076.33,
+      "var_diaria_pct": 0.24,
+      "brecha_pct": 2.74
+    },
+    {
+      "fecha": "2025-04-08",
+      "oficial_minorista": 1106.36,
+      "oficial_mayorista": 1076.58,
+      "var_diaria_pct": 0.05,
+      "brecha_pct": 2.77
+    },
+    {
+      "fecha": "2025-04-09",
+      "oficial_minorista": 1105.57,
+      "oficial_mayorista": 1077.12,
+      "var_diaria_pct": -0.07,
+      "brecha_pct": 2.64
+    },
+    {
+      "fecha": "2025-04-10",
+      "oficial_minorista": 1106.43,
+      "oficial_mayorista": 1077.38,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 2.7
+    },
+    {
+      "fecha": "2025-04-11",
+      "oficial_minorista": 1107.96,
+      "oficial_mayorista": 1078.38,
+      "var_diaria_pct": 0.14,
+      "brecha_pct": 2.74
+    },
+    {
+      "fecha": "2025-04-14",
+      "oficial_minorista": 1233.36,
+      "oficial_mayorista": 1182.42,
+      "var_diaria_pct": 11.32,
+      "brecha_pct": 4.31
+    },
+    {
+      "fecha": "2025-04-15",
+      "oficial_minorista": 1233.99,
+      "oficial_mayorista": 1200.83,
+      "var_diaria_pct": 0.05,
+      "brecha_pct": 2.76
+    },
+    {
+      "fecha": "2025-04-16",
+      "oficial_minorista": 1179.47,
+      "oficial_mayorista": 1172.83,
+      "var_diaria_pct": -4.42,
+      "brecha_pct": 0.57
+    },
+    {
+      "fecha": "2025-04-21",
+      "oficial_minorista": 1114.83,
+      "oficial_mayorista": 1070.42,
+      "var_diaria_pct": -5.48,
+      "brecha_pct": 4.15
+    },
+    {
+      "fecha": "2025-04-22",
+      "oficial_minorista": 1125.54,
+      "oficial_mayorista": 1093.33,
+      "var_diaria_pct": 0.96,
+      "brecha_pct": 2.95
+    },
+    {
+      "fecha": "2025-04-23",
+      "oficial_minorista": 1174.51,
+      "oficial_mayorista": 1122.5,
+      "var_diaria_pct": 4.35,
+      "brecha_pct": 4.63
+    },
+    {
+      "fecha": "2025-04-24",
+      "oficial_minorista": 1196.88,
+      "oficial_mayorista": 1176.42,
+      "var_diaria_pct": 1.9,
+      "brecha_pct": 1.74
+    },
+    {
+      "fecha": "2025-04-25",
+      "oficial_minorista": 1193.62,
+      "oficial_mayorista": 1174.17,
+      "var_diaria_pct": -0.27,
+      "brecha_pct": 1.66
+    },
+    {
+      "fecha": "2025-04-28",
+      "oficial_minorista": 1192.84,
+      "oficial_mayorista": 1163.17,
+      "var_diaria_pct": -0.07,
+      "brecha_pct": 2.55
+    },
+    {
+      "fecha": "2025-04-29",
+      "oficial_minorista": 1194.45,
+      "oficial_mayorista": 1170.67,
+      "var_diaria_pct": 0.13,
+      "brecha_pct": 2.03
+    },
+    {
+      "fecha": "2025-04-30",
+      "oficial_minorista": 1193.88,
+      "oficial_mayorista": 1172.0,
+      "var_diaria_pct": -0.05,
+      "brecha_pct": 1.87
+    },
+    {
+      "fecha": "2025-05-05",
+      "oficial_minorista": 1216.47,
+      "oficial_mayorista": 1178.5,
+      "var_diaria_pct": 1.89,
+      "brecha_pct": 3.22
+    },
+    {
+      "fecha": "2025-05-06",
+      "oficial_minorista": 1220.45,
+      "oficial_mayorista": 1203.83,
+      "var_diaria_pct": 0.33,
+      "brecha_pct": 1.38
+    },
+    {
+      "fecha": "2025-05-07",
+      "oficial_minorista": 1152.76,
+      "oficial_mayorista": 1153.5,
+      "var_diaria_pct": -5.55,
+      "brecha_pct": -0.06
+    },
+    {
+      "fecha": "2025-05-08",
+      "oficial_minorista": 1138.07,
+      "oficial_mayorista": 1117.5,
+      "var_diaria_pct": -1.27,
+      "brecha_pct": 1.84
+    },
+    {
+      "fecha": "2025-05-09",
+      "oficial_minorista": 1166.96,
+      "oficial_mayorista": 1113.58,
+      "var_diaria_pct": 2.54,
+      "brecha_pct": 4.79
+    },
+    {
+      "fecha": "2025-05-12",
+      "oficial_minorista": 1155.43,
+      "oficial_mayorista": 1126.0,
+      "var_diaria_pct": -0.99,
+      "brecha_pct": 2.61
+    },
+    {
+      "fecha": "2025-05-13",
+      "oficial_minorista": 1150.3,
+      "oficial_mayorista": 1125.67,
+      "var_diaria_pct": -0.44,
+      "brecha_pct": 2.19
+    },
+    {
+      "fecha": "2025-05-14",
+      "oficial_minorista": 1153.47,
+      "oficial_mayorista": 1129.83,
+      "var_diaria_pct": 0.28,
+      "brecha_pct": 2.09
+    },
+    {
+      "fecha": "2025-05-15",
+      "oficial_minorista": 1155.2,
+      "oficial_mayorista": 1135.5,
+      "var_diaria_pct": 0.15,
+      "brecha_pct": 1.73
+    },
+    {
+      "fecha": "2025-05-16",
+      "oficial_minorista": 1167.84,
+      "oficial_mayorista": 1146.17,
+      "var_diaria_pct": 1.09,
+      "brecha_pct": 1.89
+    },
+    {
+      "fecha": "2025-05-19",
+      "oficial_minorista": 1157.77,
+      "oficial_mayorista": 1134.25,
+      "var_diaria_pct": -0.86,
+      "brecha_pct": 2.07
+    },
+    {
+      "fecha": "2025-05-20",
+      "oficial_minorista": 1162.22,
+      "oficial_mayorista": 1142.0,
+      "var_diaria_pct": 0.38,
+      "brecha_pct": 1.77
+    },
+    {
+      "fecha": "2025-05-21",
+      "oficial_minorista": 1166.64,
+      "oficial_mayorista": 1145.0,
+      "var_diaria_pct": 0.38,
+      "brecha_pct": 1.89
+    },
+    {
+      "fecha": "2025-05-22",
+      "oficial_minorista": 1161.91,
+      "oficial_mayorista": 1143.58,
+      "var_diaria_pct": -0.41,
+      "brecha_pct": 1.6
+    },
+    {
+      "fecha": "2025-05-23",
+      "oficial_minorista": 1157.43,
+      "oficial_mayorista": 1137.0,
+      "var_diaria_pct": -0.39,
+      "brecha_pct": 1.8
+    },
+    {
+      "fecha": "2025-05-26",
+      "oficial_minorista": 1163.94,
+      "oficial_mayorista": 1139.83,
+      "var_diaria_pct": 0.56,
+      "brecha_pct": 2.11
+    },
+    {
+      "fecha": "2025-05-27",
+      "oficial_minorista": 1174.39,
+      "oficial_mayorista": 1148.0,
+      "var_diaria_pct": 0.9,
+      "brecha_pct": 2.3
+    },
+    {
+      "fecha": "2025-05-28",
+      "oficial_minorista": 1180.0,
+      "oficial_mayorista": 1161.0,
+      "var_diaria_pct": 0.48,
+      "brecha_pct": 1.64
+    },
+    {
+      "fecha": "2025-05-29",
+      "oficial_minorista": 1199.79,
+      "oficial_mayorista": 1174.5,
+      "var_diaria_pct": 1.68,
+      "brecha_pct": 2.15
+    },
+    {
+      "fecha": "2025-05-30",
+      "oficial_minorista": 1209.35,
+      "oficial_mayorista": 1195.33,
+      "var_diaria_pct": 0.8,
+      "brecha_pct": 1.17
+    },
+    {
+      "fecha": "2025-06-02",
+      "oficial_minorista": 1199.85,
+      "oficial_mayorista": 1181.17,
+      "var_diaria_pct": -0.79,
+      "brecha_pct": 1.58
+    },
+    {
+      "fecha": "2025-06-03",
+      "oficial_minorista": 1203.75,
+      "oficial_mayorista": 1184.0,
+      "var_diaria_pct": 0.33,
+      "brecha_pct": 1.67
+    },
+    {
+      "fecha": "2025-06-04",
+      "oficial_minorista": 1199.07,
+      "oficial_mayorista": 1184.33,
+      "var_diaria_pct": -0.39,
+      "brecha_pct": 1.24
+    },
+    {
+      "fecha": "2025-06-05",
+      "oficial_minorista": 1206.55,
+      "oficial_mayorista": 1189.67,
+      "var_diaria_pct": 0.62,
+      "brecha_pct": 1.42
+    },
+    {
+      "fecha": "2025-06-06",
+      "oficial_minorista": 1205.86,
+      "oficial_mayorista": 1190.0,
+      "var_diaria_pct": -0.06,
+      "brecha_pct": 1.33
+    },
+    {
+      "fecha": "2025-06-09",
+      "oficial_minorista": 1201.33,
+      "oficial_mayorista": 1186.42,
+      "var_diaria_pct": -0.38,
+      "brecha_pct": 1.26
+    },
+    {
+      "fecha": "2025-06-10",
+      "oficial_minorista": 1202.12,
+      "oficial_mayorista": 1187.0,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 1.27
+    },
+    {
+      "fecha": "2025-06-11",
+      "oficial_minorista": 1200.23,
+      "oficial_mayorista": 1184.5,
+      "var_diaria_pct": -0.16,
+      "brecha_pct": 1.33
+    },
+    {
+      "fecha": "2025-06-12",
+      "oficial_minorista": 1202.73,
+      "oficial_mayorista": 1185.5,
+      "var_diaria_pct": 0.21,
+      "brecha_pct": 1.45
+    },
+    {
+      "fecha": "2025-06-13",
+      "oficial_minorista": 1201.12,
+      "oficial_mayorista": 1187.67,
+      "var_diaria_pct": -0.13,
+      "brecha_pct": 1.13
+    },
+    {
+      "fecha": "2025-06-17",
+      "oficial_minorista": 1189.61,
+      "oficial_mayorista": 1180.08,
+      "var_diaria_pct": -0.96,
+      "brecha_pct": 0.81
+    },
+    {
+      "fecha": "2025-06-18",
+      "oficial_minorista": 1160.98,
+      "oficial_mayorista": 1151.0,
+      "var_diaria_pct": -2.41,
+      "brecha_pct": 0.87
+    },
+    {
+      "fecha": "2025-06-19",
+      "oficial_minorista": 1180.19,
+      "oficial_mayorista": 1156.17,
+      "var_diaria_pct": 1.65,
+      "brecha_pct": 2.08
+    },
+    {
+      "fecha": "2025-06-23",
+      "oficial_minorista": 1188.8,
+      "oficial_mayorista": 1167.33,
+      "var_diaria_pct": 0.73,
+      "brecha_pct": 1.84
+    },
+    {
+      "fecha": "2025-06-24",
+      "oficial_minorista": 1192.91,
+      "oficial_mayorista": 1176.0,
+      "var_diaria_pct": 0.35,
+      "brecha_pct": 1.44
+    },
+    {
+      "fecha": "2025-06-25",
+      "oficial_minorista": 1203.44,
+      "oficial_mayorista": 1176.33,
+      "var_diaria_pct": 0.88,
+      "brecha_pct": 2.3
+    },
+    {
+      "fecha": "2025-06-26",
+      "oficial_minorista": 1209.78,
+      "oficial_mayorista": 1194.67,
+      "var_diaria_pct": 0.53,
+      "brecha_pct": 1.27
+    },
+    {
+      "fecha": "2025-06-27",
+      "oficial_minorista": 1204.62,
+      "oficial_mayorista": 1189.83,
+      "var_diaria_pct": -0.43,
+      "brecha_pct": 1.24
+    },
+    {
+      "fecha": "2025-06-30",
+      "oficial_minorista": 1217.87,
+      "oficial_mayorista": 1194.08,
+      "var_diaria_pct": 1.1,
+      "brecha_pct": 1.99
+    },
+    {
+      "fecha": "2025-07-01",
+      "oficial_minorista": 1237.18,
+      "oficial_mayorista": 1203.0,
+      "var_diaria_pct": 1.59,
+      "brecha_pct": 2.84
+    },
+    {
+      "fecha": "2025-07-02",
+      "oficial_minorista": 1248.43,
+      "oficial_mayorista": 1231.33,
+      "var_diaria_pct": 0.91,
+      "brecha_pct": 1.39
+    },
+    {
+      "fecha": "2025-07-03",
+      "oficial_minorista": 1245.85,
+      "oficial_mayorista": 1226.92,
+      "var_diaria_pct": -0.21,
+      "brecha_pct": 1.54
+    },
+    {
+      "fecha": "2025-07-04",
+      "oficial_minorista": 1260.36,
+      "oficial_mayorista": 1239.83,
+      "var_diaria_pct": 1.16,
+      "brecha_pct": 1.66
+    },
+    {
+      "fecha": "2025-07-07",
+      "oficial_minorista": 1282.47,
+      "oficial_mayorista": 1257.92,
+      "var_diaria_pct": 1.75,
+      "brecha_pct": 1.95
+    },
+    {
+      "fecha": "2025-07-08",
+      "oficial_minorista": 1276.79,
+      "oficial_mayorista": 1258.0,
+      "var_diaria_pct": -0.44,
+      "brecha_pct": 1.49
+    },
+    {
+      "fecha": "2025-07-10",
+      "oficial_minorista": 1279.22,
+      "oficial_mayorista": 1261.17,
+      "var_diaria_pct": 0.19,
+      "brecha_pct": 1.43
+    },
+    {
+      "fecha": "2025-07-11",
+      "oficial_minorista": 1280.85,
+      "oficial_mayorista": 1261.58,
+      "var_diaria_pct": 0.13,
+      "brecha_pct": 1.53
+    },
+    {
+      "fecha": "2025-07-14",
+      "oficial_minorista": 1291.23,
+      "oficial_mayorista": 1266.17,
+      "var_diaria_pct": 0.81,
+      "brecha_pct": 1.98
+    },
+    {
+      "fecha": "2025-07-15",
+      "oficial_minorista": 1288.17,
+      "oficial_mayorista": 1277.0,
+      "var_diaria_pct": -0.24,
+      "brecha_pct": 0.87
+    },
+    {
+      "fecha": "2025-07-16",
+      "oficial_minorista": 1278.62,
+      "oficial_mayorista": 1259.92,
+      "var_diaria_pct": -0.74,
+      "brecha_pct": 1.48
+    },
+    {
+      "fecha": "2025-07-17",
+      "oficial_minorista": 1289.98,
+      "oficial_mayorista": 1266.25,
+      "var_diaria_pct": 0.89,
+      "brecha_pct": 1.87
+    },
+    {
+      "fecha": "2025-07-18",
+      "oficial_minorista": 1307.33,
+      "oficial_mayorista": 1283.83,
+      "var_diaria_pct": 1.34,
+      "brecha_pct": 1.83
+    },
+    {
+      "fecha": "2025-07-21",
+      "oficial_minorista": 1298.51,
+      "oficial_mayorista": 1286.0,
+      "var_diaria_pct": -0.67,
+      "brecha_pct": 0.97
+    },
+    {
+      "fecha": "2025-07-22",
+      "oficial_minorista": 1278.32,
+      "oficial_mayorista": 1266.17,
+      "var_diaria_pct": -1.55,
+      "brecha_pct": 0.96
+    },
+    {
+      "fecha": "2025-07-23",
+      "oficial_minorista": 1277.43,
+      "oficial_mayorista": 1259.67,
+      "var_diaria_pct": -0.07,
+      "brecha_pct": 1.41
+    },
+    {
+      "fecha": "2025-07-24",
+      "oficial_minorista": 1284.92,
+      "oficial_mayorista": 1262.0,
+      "var_diaria_pct": 0.59,
+      "brecha_pct": 1.82
+    },
+    {
+      "fecha": "2025-07-25",
+      "oficial_minorista": 1300.14,
+      "oficial_mayorista": 1277.75,
+      "var_diaria_pct": 1.18,
+      "brecha_pct": 1.75
+    },
+    {
+      "fecha": "2025-07-28",
+      "oficial_minorista": 1305.11,
+      "oficial_mayorista": 1287.33,
+      "var_diaria_pct": 0.38,
+      "brecha_pct": 1.38
+    },
+    {
+      "fecha": "2025-07-29",
+      "oficial_minorista": 1305.05,
+      "oficial_mayorista": 1296.67,
+      "var_diaria_pct": -0.0,
+      "brecha_pct": 0.65
+    },
+    {
+      "fecha": "2025-07-30",
+      "oficial_minorista": 1325.63,
+      "oficial_mayorista": 1294.17,
+      "var_diaria_pct": 1.58,
+      "brecha_pct": 2.43
+    },
+    {
+      "fecha": "2025-07-31",
+      "oficial_minorista": 1385.56,
+      "oficial_mayorista": 1351.83,
+      "var_diaria_pct": 4.52,
+      "brecha_pct": 2.49
+    },
+    {
+      "fecha": "2025-08-01",
+      "oficial_minorista": 1375.79,
+      "oficial_mayorista": 1361.33,
+      "var_diaria_pct": -0.71,
+      "brecha_pct": 1.06
+    },
+    {
+      "fecha": "2025-08-04",
+      "oficial_minorista": 1372.68,
+      "oficial_mayorista": 1361.83,
+      "var_diaria_pct": -0.23,
+      "brecha_pct": 0.8
+    },
+    {
+      "fecha": "2025-08-05",
+      "oficial_minorista": 1355.58,
+      "oficial_mayorista": 1351.17,
+      "var_diaria_pct": -1.25,
+      "brecha_pct": 0.33
+    },
+    {
+      "fecha": "2025-08-06",
+      "oficial_minorista": 1346.52,
+      "oficial_mayorista": 1333.67,
+      "var_diaria_pct": -0.67,
+      "brecha_pct": 0.96
+    },
+    {
+      "fecha": "2025-08-07",
+      "oficial_minorista": 1339.62,
+      "oficial_mayorista": 1331.08,
+      "var_diaria_pct": -0.51,
+      "brecha_pct": 0.64
+    },
+    {
+      "fecha": "2025-08-08",
+      "oficial_minorista": 1337.04,
+      "oficial_mayorista": 1329.42,
+      "var_diaria_pct": -0.19,
+      "brecha_pct": 0.57
+    },
+    {
+      "fecha": "2025-08-11",
+      "oficial_minorista": 1339.16,
+      "oficial_mayorista": 1330.5,
+      "var_diaria_pct": 0.16,
+      "brecha_pct": 0.65
+    },
+    {
+      "fecha": "2025-08-12",
+      "oficial_minorista": 1330.76,
+      "oficial_mayorista": 1321.5,
+      "var_diaria_pct": -0.63,
+      "brecha_pct": 0.7
+    },
+    {
+      "fecha": "2025-08-13",
+      "oficial_minorista": 1328.23,
+      "oficial_mayorista": 1318.0,
+      "var_diaria_pct": -0.19,
+      "brecha_pct": 0.78
+    },
+    {
+      "fecha": "2025-08-14",
+      "oficial_minorista": 1311.41,
+      "oficial_mayorista": 1308.33,
+      "var_diaria_pct": -1.27,
+      "brecha_pct": 0.24
+    },
+    {
+      "fecha": "2025-08-18",
+      "oficial_minorista": 1314.24,
+      "oficial_mayorista": 1298.83,
+      "var_diaria_pct": 0.22,
+      "brecha_pct": 1.19
+    },
+    {
+      "fecha": "2025-08-19",
+      "oficial_minorista": 1312.95,
+      "oficial_mayorista": 1292.33,
+      "var_diaria_pct": -0.1,
+      "brecha_pct": 1.6
+    },
+    {
+      "fecha": "2025-08-20",
+      "oficial_minorista": 1317.84,
+      "oficial_mayorista": 1298.5,
+      "var_diaria_pct": 0.37,
+      "brecha_pct": 1.49
+    },
+    {
+      "fecha": "2025-08-21",
+      "oficial_minorista": 1329.78,
+      "oficial_mayorista": 1309.25,
+      "var_diaria_pct": 0.91,
+      "brecha_pct": 1.57
+    },
+    {
+      "fecha": "2025-08-22",
+      "oficial_minorista": 1337.23,
+      "oficial_mayorista": 1321.58,
+      "var_diaria_pct": 0.56,
+      "brecha_pct": 1.18
+    },
+    {
+      "fecha": "2025-08-25",
+      "oficial_minorista": 1367.98,
+      "oficial_mayorista": 1344.17,
+      "var_diaria_pct": 2.3,
+      "brecha_pct": 1.77
+    },
+    {
+      "fecha": "2025-08-26",
+      "oficial_minorista": 1377.12,
+      "oficial_mayorista": 1352.33,
+      "var_diaria_pct": 0.67,
+      "brecha_pct": 1.83
+    },
+    {
+      "fecha": "2025-08-27",
+      "oficial_minorista": 1370.79,
+      "oficial_mayorista": 1359.42,
+      "var_diaria_pct": -0.46,
+      "brecha_pct": 0.84
+    },
+    {
+      "fecha": "2025-08-28",
+      "oficial_minorista": 1349.44,
+      "oficial_mayorista": 1343.67,
+      "var_diaria_pct": -1.56,
+      "brecha_pct": 0.43
+    },
+    {
+      "fecha": "2025-08-29",
+      "oficial_minorista": 1361.42,
+      "oficial_mayorista": 1323.83,
+      "var_diaria_pct": 0.89,
+      "brecha_pct": 2.84
+    },
+    {
+      "fecha": "2025-09-01",
+      "oficial_minorista": 1391.88,
+      "oficial_mayorista": 1371.17,
+      "var_diaria_pct": 2.24,
+      "brecha_pct": 1.51
+    },
+    {
+      "fecha": "2025-09-02",
+      "oficial_minorista": 1378.91,
+      "oficial_mayorista": 1368.25,
+      "var_diaria_pct": -0.93,
+      "brecha_pct": 0.78
+    },
+    {
+      "fecha": "2025-09-03",
+      "oficial_minorista": 1377.09,
+      "oficial_mayorista": 1360.17,
+      "var_diaria_pct": -0.13,
+      "brecha_pct": 1.24
+    },
+    {
+      "fecha": "2025-09-04",
+      "oficial_minorista": 1382.69,
+      "oficial_mayorista": 1362.33,
+      "var_diaria_pct": 0.41,
+      "brecha_pct": 1.49
+    },
+    {
+      "fecha": "2025-09-05",
+      "oficial_minorista": 1386.8,
+      "oficial_mayorista": 1365.42,
+      "var_diaria_pct": 0.3,
+      "brecha_pct": 1.57
+    },
+    {
+      "fecha": "2025-09-08",
+      "oficial_minorista": 1435.17,
+      "oficial_mayorista": 1422.17,
+      "var_diaria_pct": 3.49,
+      "brecha_pct": 0.91
+    },
+    {
+      "fecha": "2025-09-09",
+      "oficial_minorista": 1432.85,
+      "oficial_mayorista": 1418.67,
+      "var_diaria_pct": -0.16,
+      "brecha_pct": 1.0
+    },
+    {
+      "fecha": "2025-09-10",
+      "oficial_minorista": 1433.79,
+      "oficial_mayorista": 1419.92,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 0.98
+    },
+    {
+      "fecha": "2025-09-11",
+      "oficial_minorista": 1445.43,
+      "oficial_mayorista": 1427.58,
+      "var_diaria_pct": 0.81,
+      "brecha_pct": 1.25
+    },
+    {
+      "fecha": "2025-09-12",
+      "oficial_minorista": 1467.42,
+      "oficial_mayorista": 1447.17,
+      "var_diaria_pct": 1.52,
+      "brecha_pct": 1.4
+    },
+    {
+      "fecha": "2025-09-15",
+      "oficial_minorista": 1479.81,
+      "oficial_mayorista": 1462.0,
+      "var_diaria_pct": 0.84,
+      "brecha_pct": 1.22
+    },
+    {
+      "fecha": "2025-09-16",
+      "oficial_minorista": 1482.02,
+      "oficial_mayorista": 1464.67,
+      "var_diaria_pct": 0.15,
+      "brecha_pct": 1.18
+    },
+    {
+      "fecha": "2025-09-17",
+      "oficial_minorista": 1489.99,
+      "oficial_mayorista": 1471.42,
+      "var_diaria_pct": 0.54,
+      "brecha_pct": 1.26
+    },
+    {
+      "fecha": "2025-09-18",
+      "oficial_minorista": 1509.37,
+      "oficial_mayorista": 1474.25,
+      "var_diaria_pct": 1.3,
+      "brecha_pct": 2.38
+    },
+    {
+      "fecha": "2025-09-19",
+      "oficial_minorista": 1523.75,
+      "oficial_mayorista": 1474.75,
+      "var_diaria_pct": 0.95,
+      "brecha_pct": 3.32
+    },
+    {
+      "fecha": "2025-09-22",
+      "oficial_minorista": 1438.3,
+      "oficial_mayorista": 1425.67,
+      "var_diaria_pct": -5.61,
+      "brecha_pct": 0.89
+    },
+    {
+      "fecha": "2025-09-23",
+      "oficial_minorista": 1391.95,
+      "oficial_mayorista": 1354.17,
+      "var_diaria_pct": -3.22,
+      "brecha_pct": 2.79
+    },
+    {
+      "fecha": "2025-09-24",
+      "oficial_minorista": 1367.95,
+      "oficial_mayorista": 1343.33,
+      "var_diaria_pct": -1.72,
+      "brecha_pct": 1.83
+    },
+    {
+      "fecha": "2025-09-25",
+      "oficial_minorista": 1354.03,
+      "oficial_mayorista": 1325.08,
+      "var_diaria_pct": -1.02,
+      "brecha_pct": 2.18
+    },
+    {
+      "fecha": "2025-09-26",
+      "oficial_minorista": 1364.73,
+      "oficial_mayorista": 1332.0,
+      "var_diaria_pct": 0.79,
+      "brecha_pct": 2.46
+    },
+    {
+      "fecha": "2025-09-29",
+      "oficial_minorista": 1378.76,
+      "oficial_mayorista": 1341.0,
+      "var_diaria_pct": 1.03,
+      "brecha_pct": 2.82
+    },
+    {
+      "fecha": "2025-09-30",
+      "oficial_minorista": 1406.79,
+      "oficial_mayorista": 1366.58,
+      "var_diaria_pct": 2.03,
+      "brecha_pct": 2.94
+    },
+    {
+      "fecha": "2025-10-01",
+      "oficial_minorista": 1456.89,
+      "oficial_mayorista": 1423.83,
+      "var_diaria_pct": 3.56,
+      "brecha_pct": 2.32
+    },
+    {
+      "fecha": "2025-10-02",
+      "oficial_minorista": 1454.16,
+      "oficial_mayorista": 1424.75,
+      "var_diaria_pct": -0.19,
+      "brecha_pct": 2.06
+    },
+    {
+      "fecha": "2025-10-03",
+      "oficial_minorista": 1454.86,
+      "oficial_mayorista": 1424.75,
+      "var_diaria_pct": 0.05,
+      "brecha_pct": 2.11
+    },
+    {
+      "fecha": "2025-10-06",
+      "oficial_minorista": 1460.2,
+      "oficial_mayorista": 1429.75,
+      "var_diaria_pct": 0.37,
+      "brecha_pct": 2.13
+    },
+    {
+      "fecha": "2025-10-07",
+      "oficial_minorista": 1460.63,
+      "oficial_mayorista": 1429.75,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 2.16
+    },
+    {
+      "fecha": "2025-10-08",
+      "oficial_minorista": 1462.7,
+      "oficial_mayorista": 1429.75,
+      "var_diaria_pct": 0.14,
+      "brecha_pct": 2.3
+    },
+    {
+      "fecha": "2025-10-09",
+      "oficial_minorista": 1459.28,
+      "oficial_mayorista": 1451.75,
+      "var_diaria_pct": -0.23,
+      "brecha_pct": 0.52
+    },
+    {
+      "fecha": "2025-10-13",
+      "oficial_minorista": 1378.58,
+      "oficial_mayorista": 1347.67,
+      "var_diaria_pct": -5.53,
+      "brecha_pct": 2.29
+    },
+    {
+      "fecha": "2025-10-14",
+      "oficial_minorista": 1392.41,
+      "oficial_mayorista": 1359.83,
+      "var_diaria_pct": 1.0,
+      "brecha_pct": 2.4
+    },
+    {
+      "fecha": "2025-10-15",
+      "oficial_minorista": 1408.02,
+      "oficial_mayorista": 1373.5,
+      "var_diaria_pct": 1.12,
+      "brecha_pct": 2.51
+    },
+    {
+      "fecha": "2025-10-16",
+      "oficial_minorista": 1441.96,
+      "oficial_mayorista": 1387.17,
+      "var_diaria_pct": 2.41,
+      "brecha_pct": 3.95
+    },
+    {
+      "fecha": "2025-10-17",
+      "oficial_minorista": 1491.61,
+      "oficial_mayorista": 1439.5,
+      "var_diaria_pct": 3.44,
+      "brecha_pct": 3.62
+    },
+    {
+      "fecha": "2025-10-20",
+      "oficial_minorista": 1495.61,
+      "oficial_mayorista": 1462.83,
+      "var_diaria_pct": 0.27,
+      "brecha_pct": 2.24
+    },
+    {
+      "fecha": "2025-10-21",
+      "oficial_minorista": 1518.74,
+      "oficial_mayorista": 1484.75,
+      "var_diaria_pct": 1.55,
+      "brecha_pct": 2.29
+    },
+    {
+      "fecha": "2025-10-22",
+      "oficial_minorista": 1520.9,
+      "oficial_mayorista": 1487.08,
+      "var_diaria_pct": 0.14,
+      "brecha_pct": 2.27
+    },
+    {
+      "fecha": "2025-10-23",
+      "oficial_minorista": 1518.07,
+      "oficial_mayorista": 1484.0,
+      "var_diaria_pct": -0.19,
+      "brecha_pct": 2.3
+    },
+    {
+      "fecha": "2025-10-24",
+      "oficial_minorista": 1517.53,
+      "oficial_mayorista": 1485.92,
+      "var_diaria_pct": -0.04,
+      "brecha_pct": 2.13
+    },
+    {
+      "fecha": "2025-10-27",
+      "oficial_minorista": 1451.78,
+      "oficial_mayorista": 1378.92,
+      "var_diaria_pct": -4.33,
+      "brecha_pct": 5.28
+    },
+    {
+      "fecha": "2025-10-28",
+      "oficial_minorista": 1487.76,
+      "oficial_mayorista": 1470.83,
+      "var_diaria_pct": 2.48,
+      "brecha_pct": 1.15
+    },
+    {
+      "fecha": "2025-10-29",
+      "oficial_minorista": 1464.4,
+      "oficial_mayorista": 1451.5,
+      "var_diaria_pct": -1.57,
+      "brecha_pct": 0.89
+    },
+    {
+      "fecha": "2025-10-30",
+      "oficial_minorista": 1464.99,
+      "oficial_mayorista": 1433.67,
+      "var_diaria_pct": 0.04,
+      "brecha_pct": 2.18
+    },
+    {
+      "fecha": "2025-10-31",
+      "oficial_minorista": 1475.11,
+      "oficial_mayorista": 1443.0,
+      "var_diaria_pct": 0.69,
+      "brecha_pct": 2.23
+    },
+    {
+      "fecha": "2025-11-03",
+      "oficial_minorista": 1494.62,
+      "oficial_mayorista": 1457.42,
+      "var_diaria_pct": 1.32,
+      "brecha_pct": 2.55
+    },
+    {
+      "fecha": "2025-11-04",
+      "oficial_minorista": 1488.75,
+      "oficial_mayorista": 1473.17,
+      "var_diaria_pct": -0.39,
+      "brecha_pct": 1.06
+    },
+    {
+      "fecha": "2025-11-05",
+      "oficial_minorista": 1476.48,
+      "oficial_mayorista": 1447.5,
+      "var_diaria_pct": -0.82,
+      "brecha_pct": 2.0
+    },
+    {
+      "fecha": "2025-11-07",
+      "oficial_minorista": 1454.66,
+      "oficial_mayorista": 1441.5,
+      "var_diaria_pct": -1.48,
+      "brecha_pct": 0.91
+    },
+    {
+      "fecha": "2025-11-10",
+      "oficial_minorista": 1450.65,
+      "oficial_mayorista": 1419.33,
+      "var_diaria_pct": -0.28,
+      "brecha_pct": 2.21
+    },
+    {
+      "fecha": "2025-11-11",
+      "oficial_minorista": 1444.83,
+      "oficial_mayorista": 1416.5,
+      "var_diaria_pct": -0.4,
+      "brecha_pct": 2.0
+    },
+    {
+      "fecha": "2025-11-12",
+      "oficial_minorista": 1433.92,
+      "oficial_mayorista": 1402.0,
+      "var_diaria_pct": -0.76,
+      "brecha_pct": 2.28
+    },
+    {
+      "fecha": "2025-11-13",
+      "oficial_minorista": 1433.55,
+      "oficial_mayorista": 1408.83,
+      "var_diaria_pct": -0.03,
+      "brecha_pct": 1.75
+    },
+    {
+      "fecha": "2025-11-14",
+      "oficial_minorista": 1432.06,
+      "oficial_mayorista": 1405.0,
+      "var_diaria_pct": -0.1,
+      "brecha_pct": 1.93
+    },
+    {
+      "fecha": "2025-11-17",
+      "oficial_minorista": 1422.09,
+      "oficial_mayorista": 1401.0,
+      "var_diaria_pct": -0.7,
+      "brecha_pct": 1.51
+    },
+    {
+      "fecha": "2025-11-18",
+      "oficial_minorista": 1422.1,
+      "oficial_mayorista": 1388.0,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 2.46
+    },
+    {
+      "fecha": "2025-11-19",
+      "oficial_minorista": 1429.09,
+      "oficial_mayorista": 1402.5,
+      "var_diaria_pct": 0.49,
+      "brecha_pct": 1.9
+    },
+    {
+      "fecha": "2025-11-20",
+      "oficial_minorista": 1450.06,
+      "oficial_mayorista": 1416.67,
+      "var_diaria_pct": 1.47,
+      "brecha_pct": 2.36
+    },
+    {
+      "fecha": "2025-11-25",
+      "oficial_minorista": 1471.87,
+      "oficial_mayorista": 1442.83,
+      "var_diaria_pct": 1.5,
+      "brecha_pct": 2.01
+    },
+    {
+      "fecha": "2025-11-26",
+      "oficial_minorista": 1475.83,
+      "oficial_mayorista": 1448.5,
+      "var_diaria_pct": 0.27,
+      "brecha_pct": 1.89
+    },
+    {
+      "fecha": "2025-11-27",
+      "oficial_minorista": 1474.55,
+      "oficial_mayorista": 1448.0,
+      "var_diaria_pct": -0.09,
+      "brecha_pct": 1.83
+    },
+    {
+      "fecha": "2025-11-28",
+      "oficial_minorista": 1487.59,
+      "oficial_mayorista": 1450.75,
+      "var_diaria_pct": 0.88,
+      "brecha_pct": 2.54
+    },
+    {
+      "fecha": "2025-12-01",
+      "oficial_minorista": 1475.07,
+      "oficial_mayorista": 1449.08,
+      "var_diaria_pct": -0.84,
+      "brecha_pct": 1.79
+    },
+    {
+      "fecha": "2025-12-02",
+      "oficial_minorista": 1476.76,
+      "oficial_mayorista": 1453.58,
+      "var_diaria_pct": 0.11,
+      "brecha_pct": 1.59
+    },
+    {
+      "fecha": "2025-12-03",
+      "oficial_minorista": 1475.49,
+      "oficial_mayorista": 1453.5,
+      "var_diaria_pct": -0.09,
+      "brecha_pct": 1.51
+    },
+    {
+      "fecha": "2025-12-04",
+      "oficial_minorista": 1469.78,
+      "oficial_mayorista": 1449.33,
+      "var_diaria_pct": -0.39,
+      "brecha_pct": 1.41
+    },
+    {
+      "fecha": "2025-12-05",
+      "oficial_minorista": 1462.75,
+      "oficial_mayorista": 1438.58,
+      "var_diaria_pct": -0.48,
+      "brecha_pct": 1.68
+    },
+    {
+      "fecha": "2025-12-09",
+      "oficial_minorista": 1463.14,
+      "oficial_mayorista": 1437.42,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 1.79
+    },
+    {
+      "fecha": "2025-12-10",
+      "oficial_minorista": 1458.59,
+      "oficial_mayorista": 1439.42,
+      "var_diaria_pct": -0.31,
+      "brecha_pct": 1.33
+    },
+    {
+      "fecha": "2025-12-11",
+      "oficial_minorista": 1460.45,
+      "oficial_mayorista": 1438.25,
+      "var_diaria_pct": 0.13,
+      "brecha_pct": 1.54
+    },
+    {
+      "fecha": "2025-12-12",
+      "oficial_minorista": 1464.55,
+      "oficial_mayorista": 1438.42,
+      "var_diaria_pct": 0.28,
+      "brecha_pct": 1.82
+    },
+    {
+      "fecha": "2025-12-15",
+      "oficial_minorista": 1465.14,
+      "oficial_mayorista": 1439.83,
+      "var_diaria_pct": 0.04,
+      "brecha_pct": 1.76
+    },
+    {
+      "fecha": "2025-12-16",
+      "oficial_minorista": 1482.44,
+      "oficial_mayorista": 1451.33,
+      "var_diaria_pct": 1.18,
+      "brecha_pct": 2.14
+    },
+    {
+      "fecha": "2025-12-17",
+      "oficial_minorista": 1474.51,
+      "oficial_mayorista": 1448.58,
+      "var_diaria_pct": -0.53,
+      "brecha_pct": 1.79
+    },
+    {
+      "fecha": "2025-12-18",
+      "oficial_minorista": 1474.62,
+      "oficial_mayorista": 1453.17,
+      "var_diaria_pct": 0.01,
+      "brecha_pct": 1.48
+    },
+    {
+      "fecha": "2025-12-19",
+      "oficial_minorista": 1474.1,
+      "oficial_mayorista": 1452.25,
+      "var_diaria_pct": -0.04,
+      "brecha_pct": 1.5
+    },
+    {
+      "fecha": "2025-12-22",
+      "oficial_minorista": 1475.55,
+      "oficial_mayorista": 1450.42,
+      "var_diaria_pct": 0.1,
+      "brecha_pct": 1.73
+    },
+    {
+      "fecha": "2025-12-23",
+      "oficial_minorista": 1475.41,
+      "oficial_mayorista": 1450.5,
+      "var_diaria_pct": -0.01,
+      "brecha_pct": 1.72
+    },
+    {
+      "fecha": "2025-12-26",
+      "oficial_minorista": 1475.45,
+      "oficial_mayorista": 1450.92,
+      "var_diaria_pct": 0.0,
+      "brecha_pct": 1.69
+    },
+    {
+      "fecha": "2025-12-29",
+      "oficial_minorista": 1477.22,
+      "oficial_mayorista": 1454.92,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 1.53
+    },
+    {
+      "fecha": "2025-12-30",
+      "oficial_minorista": 1479.28,
+      "oficial_mayorista": 1459.42,
+      "var_diaria_pct": 0.14,
+      "brecha_pct": 1.36
+    },
+    {
+      "fecha": "2026-01-02",
+      "oficial_minorista": 1491.24,
+      "oficial_mayorista": 1469.61,
+      "var_diaria_pct": 0.81,
+      "brecha_pct": 1.47
+    },
+    {
+      "fecha": "2026-01-05",
+      "oficial_minorista": 1492.46,
+      "oficial_mayorista": 1472.73,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 1.34
+    },
+    {
+      "fecha": "2026-01-06",
+      "oficial_minorista": 1488.32,
+      "oficial_mayorista": 1467.62,
+      "var_diaria_pct": -0.28,
+      "brecha_pct": 1.41
+    },
+    {
+      "fecha": "2026-01-07",
+      "oficial_minorista": 1485.21,
+      "oficial_mayorista": 1466.03,
+      "var_diaria_pct": -0.21,
+      "brecha_pct": 1.31
+    },
+    {
+      "fecha": "2026-01-08",
+      "oficial_minorista": 1482.66,
+      "oficial_mayorista": 1459.58,
+      "var_diaria_pct": -0.17,
+      "brecha_pct": 1.58
+    },
+    {
+      "fecha": "2026-01-09",
+      "oficial_minorista": 1483.19,
+      "oficial_mayorista": 1466.47,
+      "var_diaria_pct": 0.04,
+      "brecha_pct": 1.14
+    },
+    {
+      "fecha": "2026-01-12",
+      "oficial_minorista": 1482.33,
+      "oficial_mayorista": 1466.65,
+      "var_diaria_pct": -0.06,
+      "brecha_pct": 1.07
+    },
+    {
+      "fecha": "2026-01-13",
+      "oficial_minorista": 1482.52,
+      "oficial_mayorista": 1463.32,
+      "var_diaria_pct": 0.01,
+      "brecha_pct": 1.31
+    },
+    {
+      "fecha": "2026-01-14",
+      "oficial_minorista": 1475.0,
+      "oficial_mayorista": 1454.32,
+      "var_diaria_pct": -0.51,
+      "brecha_pct": 1.42
+    },
+    {
+      "fecha": "2026-01-15",
+      "oficial_minorista": 1466.87,
+      "oficial_mayorista": 1443.86,
+      "var_diaria_pct": -0.55,
+      "brecha_pct": 1.59
+    },
+    {
+      "fecha": "2026-01-16",
+      "oficial_minorista": 1453.45,
+      "oficial_mayorista": 1431.06,
+      "var_diaria_pct": -0.91,
+      "brecha_pct": 1.56
+    },
+    {
+      "fecha": "2026-01-19",
+      "oficial_minorista": 1454.65,
+      "oficial_mayorista": 1432.69,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 1.53
+    },
+    {
+      "fecha": "2026-01-20",
+      "oficial_minorista": 1454.04,
+      "oficial_mayorista": 1435.63,
+      "var_diaria_pct": -0.04,
+      "brecha_pct": 1.28
+    },
+    {
+      "fecha": "2026-01-21",
+      "oficial_minorista": 1452.73,
+      "oficial_mayorista": 1429.78,
+      "var_diaria_pct": -0.09,
+      "brecha_pct": 1.61
+    },
+    {
+      "fecha": "2026-01-22",
+      "oficial_minorista": 1452.09,
+      "oficial_mayorista": 1427.03,
+      "var_diaria_pct": -0.04,
+      "brecha_pct": 1.76
+    },
+    {
+      "fecha": "2026-01-23",
+      "oficial_minorista": 1454.56,
+      "oficial_mayorista": 1433.2,
+      "var_diaria_pct": 0.17,
+      "brecha_pct": 1.49
+    },
+    {
+      "fecha": "2026-01-26",
+      "oficial_minorista": 1459.88,
+      "oficial_mayorista": 1438.46,
+      "var_diaria_pct": 0.37,
+      "brecha_pct": 1.49
+    },
+    {
+      "fecha": "2026-01-27",
+      "oficial_minorista": 1463.48,
+      "oficial_mayorista": 1441.32,
+      "var_diaria_pct": 0.25,
+      "brecha_pct": 1.54
+    },
+    {
+      "fecha": "2026-01-28",
+      "oficial_minorista": 1463.92,
+      "oficial_mayorista": 1442.7,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 1.47
+    },
+    {
+      "fecha": "2026-01-29",
+      "oficial_minorista": 1465.08,
+      "oficial_mayorista": 1446.3,
+      "var_diaria_pct": 0.08,
+      "brecha_pct": 1.3
+    },
+    {
+      "fecha": "2026-01-30",
+      "oficial_minorista": 1465.01,
+      "oficial_mayorista": 1447.67,
+      "var_diaria_pct": -0.0,
+      "brecha_pct": 1.2
+    },
+    {
+      "fecha": "2026-02-02",
+      "oficial_minorista": 1471.3,
+      "oficial_mayorista": 1451.7,
+      "var_diaria_pct": 0.43,
+      "brecha_pct": 1.35
+    },
+    {
+      "fecha": "2026-02-03",
+      "oficial_minorista": 1465.67,
+      "oficial_mayorista": 1447.67,
+      "var_diaria_pct": -0.38,
+      "brecha_pct": 1.24
+    },
+    {
+      "fecha": "2026-02-04",
+      "oficial_minorista": 1465.92,
+      "oficial_mayorista": 1447.62,
+      "var_diaria_pct": 0.02,
+      "brecha_pct": 1.26
+    },
+    {
+      "fecha": "2026-02-05",
+      "oficial_minorista": 1467.01,
+      "oficial_mayorista": 1445.62,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 1.48
+    },
+    {
+      "fecha": "2026-02-06",
+      "oficial_minorista": 1453.25,
+      "oficial_mayorista": 1430.59,
+      "var_diaria_pct": -0.94,
+      "brecha_pct": 1.58
+    },
+    {
+      "fecha": "2026-02-09",
+      "oficial_minorista": 1445.77,
+      "oficial_mayorista": 1423.36,
+      "var_diaria_pct": -0.51,
+      "brecha_pct": 1.57
+    },
+    {
+      "fecha": "2026-02-10",
+      "oficial_minorista": 1428.11,
+      "oficial_mayorista": 1405.43,
+      "var_diaria_pct": -1.22,
+      "brecha_pct": 1.61
+    },
+    {
+      "fecha": "2026-02-11",
+      "oficial_minorista": 1427.34,
+      "oficial_mayorista": 1403.7,
+      "var_diaria_pct": -0.05,
+      "brecha_pct": 1.68
+    },
+    {
+      "fecha": "2026-02-12",
+      "oficial_minorista": 1420.27,
+      "oficial_mayorista": 1394.15,
+      "var_diaria_pct": -0.5,
+      "brecha_pct": 1.87
+    },
+    {
+      "fecha": "2026-02-13",
+      "oficial_minorista": 1420.64,
+      "oficial_mayorista": 1395.42,
+      "var_diaria_pct": 0.03,
+      "brecha_pct": 1.81
+    },
+    {
+      "fecha": "2026-02-18",
+      "oficial_minorista": 1424.61,
+      "oficial_mayorista": 1401.81,
+      "var_diaria_pct": 0.28,
+      "brecha_pct": 1.63
+    },
+    {
+      "fecha": "2026-02-19",
+      "oficial_minorista": 1419.32,
+      "oficial_mayorista": 1391.97,
+      "var_diaria_pct": -0.37,
+      "brecha_pct": 1.96
+    },
+    {
+      "fecha": "2026-02-20",
+      "oficial_minorista": 1399.15,
+      "oficial_mayorista": 1384.2,
+      "var_diaria_pct": -1.42,
+      "brecha_pct": 1.08
+    },
+    {
+      "fecha": "2026-02-23",
+      "oficial_minorista": 1392.75,
+      "oficial_mayorista": 1367.24,
+      "var_diaria_pct": -0.46,
+      "brecha_pct": 1.87
+    },
+    {
+      "fecha": "2026-02-24",
+      "oficial_minorista": 1400.12,
+      "oficial_mayorista": 1377.09,
+      "var_diaria_pct": 0.53,
+      "brecha_pct": 1.67
+    },
+    {
+      "fecha": "2026-02-25",
+      "oficial_minorista": 1416.53,
+      "oficial_mayorista": 1388.58,
+      "var_diaria_pct": 1.17,
+      "brecha_pct": 2.01
+    },
+    {
+      "fecha": "2026-02-26",
+      "oficial_minorista": 1429.59,
+      "oficial_mayorista": 1408.7,
+      "var_diaria_pct": 0.92,
+      "brecha_pct": 1.48
+    },
+    {
+      "fecha": "2026-02-27",
+      "oficial_minorista": 1426.45,
+      "oficial_mayorista": 1408.97,
+      "var_diaria_pct": -0.22,
+      "brecha_pct": 1.24
+    },
+    {
+      "fecha": "2026-03-02",
+      "oficial_minorista": 1417.21,
+      "oficial_mayorista": 1401.58,
+      "var_diaria_pct": -0.65,
+      "brecha_pct": 1.12
+    },
+    {
+      "fecha": "2026-03-03",
+      "oficial_minorista": 1433.4,
+      "oficial_mayorista": 1411.11,
+      "var_diaria_pct": 1.14,
+      "brecha_pct": 1.58
+    },
+    {
+      "fecha": "2026-03-04",
+      "oficial_minorista": 1427.83,
+      "oficial_mayorista": 1401.58,
+      "var_diaria_pct": -0.39,
+      "brecha_pct": 1.87
+    },
+    {
+      "fecha": "2026-03-05",
+      "oficial_minorista": 1425.47,
+      "oficial_mayorista": 1407.15,
+      "var_diaria_pct": -0.17,
+      "brecha_pct": 1.3
+    },
+    {
+      "fecha": "2026-03-06",
+      "oficial_minorista": 1436.18,
+      "oficial_mayorista": 1413.82,
+      "var_diaria_pct": 0.75,
+      "brecha_pct": 1.58
+    },
+    {
+      "fecha": "2026-03-09",
+      "oficial_minorista": 1440.91,
+      "oficial_mayorista": 1418.28,
+      "var_diaria_pct": 0.33,
+      "brecha_pct": 1.6
+    },
+    {
+      "fecha": "2026-03-10",
+      "oficial_minorista": 1421.51,
+      "oficial_mayorista": 1402.38,
+      "var_diaria_pct": -1.35,
+      "brecha_pct": 1.36
+    },
+    {
+      "fecha": "2026-03-11",
+      "oficial_minorista": 1418.04,
+      "oficial_mayorista": 1396.45,
+      "var_diaria_pct": -0.24,
+      "brecha_pct": 1.55
+    },
+    {
+      "fecha": "2026-03-12",
+      "oficial_minorista": 1419.08,
+      "oficial_mayorista": 1399.67,
+      "var_diaria_pct": 0.07,
+      "brecha_pct": 1.39
+    },
+    {
+      "fecha": "2026-03-13",
+      "oficial_minorista": 1415.85,
+      "oficial_mayorista": 1392.99,
+      "var_diaria_pct": -0.23,
+      "brecha_pct": 1.64
+    },
+    {
+      "fecha": "2026-03-16",
+      "oficial_minorista": 1417.58,
+      "oficial_mayorista": 1394.66,
+      "var_diaria_pct": 0.12,
+      "brecha_pct": 1.64
+    },
+    {
+      "fecha": "2026-03-17",
+      "oficial_minorista": 1422.26,
+      "oficial_mayorista": 1395.51,
+      "var_diaria_pct": 0.33,
+      "brecha_pct": 1.92
+    },
+    {
+      "fecha": "2026-03-18",
+      "oficial_minorista": 1418.18,
+      "oficial_mayorista": 1399.6,
+      "var_diaria_pct": -0.29,
+      "brecha_pct": 1.33
+    },
+    {
+      "fecha": "2026-03-19",
+      "oficial_minorista": 1416.66,
+      "oficial_mayorista": 1395.51,
+      "var_diaria_pct": -0.11,
+      "brecha_pct": 1.52
+    },
+    {
+      "fecha": "2026-03-20",
+      "oficial_minorista": 1414.02,
+      "oficial_mayorista": 1393.44,
+      "var_diaria_pct": -0.19,
+      "brecha_pct": 1.48
+    },
+    {
+      "fecha": "2026-03-25",
+      "oficial_minorista": 1402.6,
+      "oficial_mayorista": 1378.97,
+      "var_diaria_pct": -0.81,
+      "brecha_pct": 1.71
+    },
+    {
+      "fecha": "2026-03-26",
+      "oficial_minorista": 1392.39,
+      "oficial_mayorista": 1370.29,
+      "var_diaria_pct": -0.73,
+      "brecha_pct": 1.61
+    },
+    {
+      "fecha": "2026-03-27",
+      "oficial_minorista": 1404.43,
+      "oficial_mayorista": 1376.1,
+      "var_diaria_pct": 0.86,
+      "brecha_pct": 2.06
+    },
+    {
+      "fecha": "2026-03-30",
+      "oficial_minorista": 1419.32,
+      "oficial_mayorista": 1394.92,
+      "var_diaria_pct": 1.06,
+      "brecha_pct": 1.75
+    },
+    {
+      "fecha": "2026-03-31",
+      "oficial_minorista": 1409.48,
+      "oficial_mayorista": 1382.76,
+      "var_diaria_pct": -0.69,
+      "brecha_pct": 1.93
+    },
+    {
+      "fecha": "2026-04-01",
+      "oficial_minorista": 1419.32,
+      "oficial_mayorista": 1387.72,
+      "var_diaria_pct": 0.7,
+      "brecha_pct": 2.28
+    },
+    {
+      "fecha": "2026-04-06",
+      "oficial_minorista": 1416.6,
+      "oficial_mayorista": 1391.69,
+      "var_diaria_pct": -0.19,
+      "brecha_pct": 1.79
+    },
+    {
+      "fecha": "2026-04-07",
+      "oficial_minorista": 1418.78,
+      "oficial_mayorista": 1395.1,
+      "var_diaria_pct": 0.15,
+      "brecha_pct": 1.7
+    },
+    {
+      "fecha": "2026-04-08",
+      "oficial_minorista": 1412.02,
+      "oficial_mayorista": 1387.03,
+      "var_diaria_pct": -0.48,
+      "brecha_pct": 1.8
+    },
+    {
+      "fecha": "2026-04-09",
+      "oficial_minorista": 1409.92,
+      "oficial_mayorista": 1383.23,
+      "var_diaria_pct": -0.15,
+      "brecha_pct": 1.93
+    },
+    {
+      "fecha": "2026-04-10",
+      "oficial_minorista": 1399.42,
+      "oficial_mayorista": 1373.9,
+      "var_diaria_pct": -0.74,
+      "brecha_pct": 1.86
+    },
+    {
+      "fecha": "2026-04-13",
+      "oficial_minorista": 1387.78,
+      "oficial_mayorista": 1362.81,
+      "var_diaria_pct": -0.83,
+      "brecha_pct": 1.83
+    },
+    {
+      "fecha": "2026-04-14",
+      "oficial_minorista": 1389.01,
+      "oficial_mayorista": 1358.52,
+      "var_diaria_pct": 0.09,
+      "brecha_pct": 2.24
+    },
+    {
+      "fecha": "2026-04-15",
+      "oficial_minorista": 1388.7,
+      "oficial_mayorista": 1363.66,
+      "var_diaria_pct": -0.02,
+      "brecha_pct": 1.84
+    },
+    {
+      "fecha": "2026-04-16",
+      "oficial_minorista": 1379.34,
+      "oficial_mayorista": 1352.98,
+      "var_diaria_pct": -0.67,
+      "brecha_pct": 1.95
+    },
+    {
+      "fecha": "2026-04-17",
+      "oficial_minorista": 1389.01,
+      "oficial_mayorista": 1360.03,
+      "var_diaria_pct": 0.7,
+      "brecha_pct": 2.13
+    },
+    {
+      "fecha": "2026-04-20",
+      "oficial_minorista": 1397.09,
+      "oficial_mayorista": 1372.77,
+      "var_diaria_pct": 0.58,
+      "brecha_pct": 1.77
+    },
+    {
+      "fecha": "2026-04-21",
+      "oficial_minorista": 1396.9,
+      "oficial_mayorista": 1379.05,
+      "var_diaria_pct": -0.01,
+      "brecha_pct": 1.29
+    },
+    {
+      "fecha": "2026-04-22",
+      "oficial_minorista": 1399.75,
+      "oficial_mayorista": 1378.13,
+      "var_diaria_pct": 0.2,
+      "brecha_pct": 1.57
+    },
+    {
+      "fecha": "2026-04-23",
+      "oficial_minorista": 1412.88,
+      "oficial_mayorista": 1387.7,
+      "var_diaria_pct": 0.94,
+      "brecha_pct": 1.81
+    },
+    {
+      "fecha": "2026-04-24",
+      "oficial_minorista": 1418.45,
+      "oficial_mayorista": 1397.21,
+      "var_diaria_pct": 0.39,
+      "brecha_pct": 1.52
+    },
+    {
+      "fecha": "2026-04-27",
+      "oficial_minorista": 1440.61,
+      "oficial_mayorista": 1412.99,
+      "var_diaria_pct": 1.56,
+      "brecha_pct": 1.95
+    },
+    {
+      "fecha": "2026-04-28",
+      "oficial_minorista": 1435.68,
+      "oficial_mayorista": 1408.15,
+      "var_diaria_pct": -0.34,
+      "brecha_pct": 1.96
+    },
+    {
+      "fecha": "2026-04-29",
+      "oficial_minorista": 1418.69,
+      "oficial_mayorista": 1395.29,
+      "var_diaria_pct": -1.18,
+      "brecha_pct": 1.68
+    },
+    {
+      "fecha": "2026-04-30",
+      "oficial_minorista": 1415.8,
+      "oficial_mayorista": 1381.1,
+      "var_diaria_pct": -0.2,
+      "brecha_pct": 2.51
+    },
+    {
+      "fecha": "2026-05-04",
+      "oficial_minorista": 1424.64,
+      "oficial_mayorista": 1398.31,
+      "var_diaria_pct": 0.62,
+      "brecha_pct": 1.88
+    },
+    {
+      "fecha": "2026-05-05",
+      "oficial_minorista": 1416.84,
+      "oficial_mayorista": 1395.19,
+      "var_diaria_pct": -0.55,
+      "brecha_pct": 1.55
+    },
+    {
+      "fecha": "2026-05-06",
+      "oficial_minorista": 1408.27,
+      "oficial_mayorista": 1386.29,
+      "var_diaria_pct": -0.6,
+      "brecha_pct": 1.59
+    },
+    {
+      "fecha": "2026-05-07",
+      "oficial_minorista": 1417.62,
+      "oficial_mayorista": 1390.64,
+      "var_diaria_pct": 0.66,
+      "brecha_pct": 1.94
+    },
+    {
+      "fecha": "2026-05-08",
+      "oficial_minorista": 1418.34,
+      "oficial_mayorista": 1394.12,
+      "var_diaria_pct": 0.05,
+      "brecha_pct": 1.74
+    },
+    {
+      "fecha": "2026-05-11",
+      "oficial_minorista": 1417.11,
+      "oficial_mayorista": 1399.47,
+      "var_diaria_pct": -0.09,
+      "brecha_pct": 1.26
+    },
+    {
+      "fecha": "2026-05-12",
+      "oficial_minorista": 1408.67,
+      "oficial_mayorista": 1386.53,
+      "var_diaria_pct": -0.6,
+      "brecha_pct": 1.6
+    },
+    {
+      "fecha": "2026-05-13",
+      "oficial_minorista": 1412.45,
+      "oficial_mayorista": 1389.21,
+      "var_diaria_pct": 0.27,
+      "brecha_pct": 1.67
+    },
+    {
+      "fecha": "2026-05-14",
+      "oficial_minorista": 1414.07,
+      "oficial_mayorista": 1393.23,
+      "var_diaria_pct": 0.11,
+      "brecha_pct": 1.5
+    }
+  ]
+}

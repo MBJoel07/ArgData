@@ -1,0 +1,683 @@
+{
+  "meta": {
+    "fuente": "INDEC / datos.gob.ar - Series de Tiempo",
+    "serie": "IPC Nivel General - Base diciembre 2016 = 100",
+    "unidad": "Índice / Variación porcentual",
+    "ultima_actualizacion": "2026-05-15 02:30",
+    "registros": 112
+  },
+  "data": [
+    {
+      "fecha": "2016-12",
+      "ipc": 100.0,
+      "var_mensual": NaN,
+      "var_interanual": NaN
+    },
+    {
+      "fecha": "2017-01",
+      "ipc": 101.59,
+      "var_mensual": 1.59,
+      "var_interanual": NaN
+    },
+    {
+      "fecha": "2017-02",
+      "ipc": 103.69,
+      "var_mensual": 2.07,
+      "var_interanual": NaN
+    },
+    {
+      "fecha": "2017-03",
+      "ipc": 106.15,
+      "var_mensual": 2.37,
+      "var_interanual": NaN
+    },
+    {
+      "fecha": "2017-04",
+      "ipc": 108.97,
+      "var_mensual": 2.66,
+      "var_interanual": NaN
+    },
+    {
+      "fecha": "2017-05",
+      "ipc": 110.53,
+      "var_mensual": 1.43,
+      "var_interanual": NaN
+    },
+    {
+      "fecha": "2017-06",
+      "ipc": 111.85,
+      "var_mensual": 1.19,
+      "var_interanual": NaN
+    },
+    {
+      "fecha": "2017-07",
+      "ipc": 113.79,
+      "var_mensual": 1.73,
+      "var_interanual": NaN
+    },
+    {
+      "fecha": "2017-08",
+      "ipc": 115.38,
+      "var_mensual": 1.4,
+      "var_interanual": NaN
+    },
+    {
+      "fecha": "2017-09",
+      "ipc": 117.57,
+      "var_mensual": 1.9,
+      "var_interanual": NaN
+    },
+    {
+      "fecha": "2017-10",
+      "ipc": 119.35,
+      "var_mensual": 1.51,
+      "var_interanual": NaN
+    },
+    {
+      "fecha": "2017-11",
+      "ipc": 120.99,
+      "var_mensual": 1.38,
+      "var_interanual": NaN
+    },
+    {
+      "fecha": "2017-12",
+      "ipc": 124.8,
+      "var_mensual": 3.14,
+      "var_interanual": 24.8
+    },
+    {
+      "fecha": "2018-01",
+      "ipc": 126.99,
+      "var_mensual": 1.76,
+      "var_interanual": 25.01
+    },
+    {
+      "fecha": "2018-02",
+      "ipc": 130.06,
+      "var_mensual": 2.42,
+      "var_interanual": 25.44
+    },
+    {
+      "fecha": "2018-03",
+      "ipc": 133.11,
+      "var_mensual": 2.34,
+      "var_interanual": 25.4
+    },
+    {
+      "fecha": "2018-04",
+      "ipc": 136.75,
+      "var_mensual": 2.74,
+      "var_interanual": 25.5
+    },
+    {
+      "fecha": "2018-05",
+      "ipc": 139.59,
+      "var_mensual": 2.08,
+      "var_interanual": 26.29
+    },
+    {
+      "fecha": "2018-06",
+      "ipc": 144.81,
+      "var_mensual": 3.74,
+      "var_interanual": 29.47
+    },
+    {
+      "fecha": "2018-07",
+      "ipc": 149.3,
+      "var_mensual": 3.1,
+      "var_interanual": 31.21
+    },
+    {
+      "fecha": "2018-08",
+      "ipc": 155.1,
+      "var_mensual": 3.89,
+      "var_interanual": 34.43
+    },
+    {
+      "fecha": "2018-09",
+      "ipc": 165.24,
+      "var_mensual": 6.53,
+      "var_interanual": 40.54
+    },
+    {
+      "fecha": "2018-10",
+      "ipc": 174.15,
+      "var_mensual": 5.39,
+      "var_interanual": 45.91
+    },
+    {
+      "fecha": "2018-11",
+      "ipc": 179.64,
+      "var_mensual": 3.15,
+      "var_interanual": 48.47
+    },
+    {
+      "fecha": "2018-12",
+      "ipc": 184.26,
+      "var_mensual": 2.57,
+      "var_interanual": 47.65
+    },
+    {
+      "fecha": "2019-01",
+      "ipc": 189.61,
+      "var_mensual": 2.91,
+      "var_interanual": 49.31
+    },
+    {
+      "fecha": "2019-02",
+      "ipc": 196.75,
+      "var_mensual": 3.77,
+      "var_interanual": 51.28
+    },
+    {
+      "fecha": "2019-03",
+      "ipc": 205.96,
+      "var_mensual": 4.68,
+      "var_interanual": 54.73
+    },
+    {
+      "fecha": "2019-04",
+      "ipc": 212.96,
+      "var_mensual": 3.4,
+      "var_interanual": 55.73
+    },
+    {
+      "fecha": "2019-05",
+      "ipc": 219.57,
+      "var_mensual": 3.1,
+      "var_interanual": 57.3
+    },
+    {
+      "fecha": "2019-06",
+      "ipc": 225.54,
+      "var_mensual": 2.72,
+      "var_interanual": 55.75
+    },
+    {
+      "fecha": "2019-07",
+      "ipc": 230.49,
+      "var_mensual": 2.2,
+      "var_interanual": 54.39
+    },
+    {
+      "fecha": "2019-08",
+      "ipc": 239.61,
+      "var_mensual": 3.95,
+      "var_interanual": 54.48
+    },
+    {
+      "fecha": "2019-09",
+      "ipc": 253.71,
+      "var_mensual": 5.89,
+      "var_interanual": 53.54
+    },
+    {
+      "fecha": "2019-10",
+      "ipc": 262.07,
+      "var_mensual": 3.29,
+      "var_interanual": 50.49
+    },
+    {
+      "fecha": "2019-11",
+      "ipc": 273.22,
+      "var_mensual": 4.25,
+      "var_interanual": 52.09
+    },
+    {
+      "fecha": "2019-12",
+      "ipc": 283.44,
+      "var_mensual": 3.74,
+      "var_interanual": 53.83
+    },
+    {
+      "fecha": "2020-01",
+      "ipc": 289.83,
+      "var_mensual": 2.25,
+      "var_interanual": 52.86
+    },
+    {
+      "fecha": "2020-02",
+      "ipc": 295.67,
+      "var_mensual": 2.01,
+      "var_interanual": 50.27
+    },
+    {
+      "fecha": "2020-03",
+      "ipc": 305.55,
+      "var_mensual": 3.34,
+      "var_interanual": 48.36
+    },
+    {
+      "fecha": "2020-04",
+      "ipc": 310.12,
+      "var_mensual": 1.5,
+      "var_interanual": 45.63
+    },
+    {
+      "fecha": "2020-05",
+      "ipc": 314.91,
+      "var_mensual": 1.54,
+      "var_interanual": 43.42
+    },
+    {
+      "fecha": "2020-06",
+      "ipc": 321.97,
+      "var_mensual": 2.24,
+      "var_interanual": 42.76
+    },
+    {
+      "fecha": "2020-07",
+      "ipc": 328.2,
+      "var_mensual": 1.93,
+      "var_interanual": 42.39
+    },
+    {
+      "fecha": "2020-08",
+      "ipc": 337.06,
+      "var_mensual": 2.7,
+      "var_interanual": 40.67
+    },
+    {
+      "fecha": "2020-09",
+      "ipc": 346.62,
+      "var_mensual": 2.84,
+      "var_interanual": 36.62
+    },
+    {
+      "fecha": "2020-10",
+      "ipc": 359.66,
+      "var_mensual": 3.76,
+      "var_interanual": 37.24
+    },
+    {
+      "fecha": "2020-11",
+      "ipc": 371.02,
+      "var_mensual": 3.16,
+      "var_interanual": 35.8
+    },
+    {
+      "fecha": "2020-12",
+      "ipc": 385.88,
+      "var_mensual": 4.01,
+      "var_interanual": 36.14
+    },
+    {
+      "fecha": "2021-01",
+      "ipc": 401.51,
+      "var_mensual": 4.05,
+      "var_interanual": 38.53
+    },
+    {
+      "fecha": "2021-02",
+      "ipc": 415.86,
+      "var_mensual": 3.57,
+      "var_interanual": 40.65
+    },
+    {
+      "fecha": "2021-03",
+      "ipc": 435.87,
+      "var_mensual": 4.81,
+      "var_interanual": 42.65
+    },
+    {
+      "fecha": "2021-04",
+      "ipc": 453.65,
+      "var_mensual": 4.08,
+      "var_interanual": 46.28
+    },
+    {
+      "fecha": "2021-05",
+      "ipc": 468.72,
+      "var_mensual": 3.32,
+      "var_interanual": 48.84
+    },
+    {
+      "fecha": "2021-06",
+      "ipc": 483.6,
+      "var_mensual": 3.17,
+      "var_interanual": 50.2
+    },
+    {
+      "fecha": "2021-07",
+      "ipc": 498.1,
+      "var_mensual": 3.0,
+      "var_interanual": 51.77
+    },
+    {
+      "fecha": "2021-08",
+      "ipc": 510.39,
+      "var_mensual": 2.47,
+      "var_interanual": 51.42
+    },
+    {
+      "fecha": "2021-09",
+      "ipc": 528.5,
+      "var_mensual": 3.55,
+      "var_interanual": 52.47
+    },
+    {
+      "fecha": "2021-10",
+      "ipc": 547.08,
+      "var_mensual": 3.52,
+      "var_interanual": 52.11
+    },
+    {
+      "fecha": "2021-11",
+      "ipc": 560.92,
+      "var_mensual": 2.53,
+      "var_interanual": 51.18
+    },
+    {
+      "fecha": "2021-12",
+      "ipc": 582.46,
+      "var_mensual": 3.84,
+      "var_interanual": 50.94
+    },
+    {
+      "fecha": "2022-01",
+      "ipc": 605.03,
+      "var_mensual": 3.88,
+      "var_interanual": 50.69
+    },
+    {
+      "fecha": "2022-02",
+      "ipc": 633.43,
+      "var_mensual": 4.69,
+      "var_interanual": 52.32
+    },
+    {
+      "fecha": "2022-03",
+      "ipc": 676.06,
+      "var_mensual": 6.73,
+      "var_interanual": 55.11
+    },
+    {
+      "fecha": "2022-04",
+      "ipc": 716.94,
+      "var_mensual": 6.05,
+      "var_interanual": 58.04
+    },
+    {
+      "fecha": "2022-05",
+      "ipc": 753.15,
+      "var_mensual": 5.05,
+      "var_interanual": 60.68
+    },
+    {
+      "fecha": "2022-06",
+      "ipc": 793.03,
+      "var_mensual": 5.3,
+      "var_interanual": 63.98
+    },
+    {
+      "fecha": "2022-07",
+      "ipc": 851.76,
+      "var_mensual": 7.41,
+      "var_interanual": 71.0
+    },
+    {
+      "fecha": "2022-08",
+      "ipc": 911.13,
+      "var_mensual": 6.97,
+      "var_interanual": 78.52
+    },
+    {
+      "fecha": "2022-09",
+      "ipc": 967.31,
+      "var_mensual": 6.17,
+      "var_interanual": 83.03
+    },
+    {
+      "fecha": "2022-10",
+      "ipc": 1028.71,
+      "var_mensual": 6.35,
+      "var_interanual": 88.04
+    },
+    {
+      "fecha": "2022-11",
+      "ipc": 1079.28,
+      "var_mensual": 4.92,
+      "var_interanual": 92.41
+    },
+    {
+      "fecha": "2022-12",
+      "ipc": 1134.59,
+      "var_mensual": 5.12,
+      "var_interanual": 94.79
+    },
+    {
+      "fecha": "2023-01",
+      "ipc": 1202.98,
+      "var_mensual": 6.03,
+      "var_interanual": 98.83
+    },
+    {
+      "fecha": "2023-02",
+      "ipc": 1282.71,
+      "var_mensual": 6.63,
+      "var_interanual": 102.5
+    },
+    {
+      "fecha": "2023-03",
+      "ipc": 1381.16,
+      "var_mensual": 7.68,
+      "var_interanual": 104.3
+    },
+    {
+      "fecha": "2023-04",
+      "ipc": 1497.21,
+      "var_mensual": 8.4,
+      "var_interanual": 108.83
+    },
+    {
+      "fecha": "2023-05",
+      "ipc": 1613.59,
+      "var_mensual": 7.77,
+      "var_interanual": 114.25
+    },
+    {
+      "fecha": "2023-06",
+      "ipc": 1709.61,
+      "var_mensual": 5.95,
+      "var_interanual": 115.58
+    },
+    {
+      "fecha": "2023-07",
+      "ipc": 1818.08,
+      "var_mensual": 6.34,
+      "var_interanual": 113.45
+    },
+    {
+      "fecha": "2023-08",
+      "ipc": 2044.28,
+      "var_mensual": 12.44,
+      "var_interanual": 124.37
+    },
+    {
+      "fecha": "2023-09",
+      "ipc": 2304.92,
+      "var_mensual": 12.75,
+      "var_interanual": 138.28
+    },
+    {
+      "fecha": "2023-10",
+      "ipc": 2496.27,
+      "var_mensual": 8.3,
+      "var_interanual": 142.66
+    },
+    {
+      "fecha": "2023-11",
+      "ipc": 2816.06,
+      "var_mensual": 12.81,
+      "var_interanual": 160.92
+    },
+    {
+      "fecha": "2023-12",
+      "ipc": 3533.19,
+      "var_mensual": 25.47,
+      "var_interanual": 211.41
+    },
+    {
+      "fecha": "2024-01",
+      "ipc": 4261.53,
+      "var_mensual": 20.61,
+      "var_interanual": 254.25
+    },
+    {
+      "fecha": "2024-02",
+      "ipc": 4825.79,
+      "var_mensual": 13.24,
+      "var_interanual": 276.22
+    },
+    {
+      "fecha": "2024-03",
+      "ipc": 5357.09,
+      "var_mensual": 11.01,
+      "var_interanual": 287.87
+    },
+    {
+      "fecha": "2024-04",
+      "ipc": 5830.23,
+      "var_mensual": 8.83,
+      "var_interanual": 289.4
+    },
+    {
+      "fecha": "2024-05",
+      "ipc": 6073.7,
+      "var_mensual": 4.18,
+      "var_interanual": 276.41
+    },
+    {
+      "fecha": "2024-06",
+      "ipc": 6351.71,
+      "var_mensual": 4.58,
+      "var_interanual": 271.53
+    },
+    {
+      "fecha": "2024-07",
+      "ipc": 6607.75,
+      "var_mensual": 4.03,
+      "var_interanual": 263.45
+    },
+    {
+      "fecha": "2024-08",
+      "ipc": 6883.44,
+      "var_mensual": 4.17,
+      "var_interanual": 236.72
+    },
+    {
+      "fecha": "2024-09",
+      "ipc": 7122.24,
+      "var_mensual": 3.47,
+      "var_interanual": 209.0
+    },
+    {
+      "fecha": "2024-10",
+      "ipc": 7313.95,
+      "var_mensual": 2.69,
+      "var_interanual": 192.99
+    },
+    {
+      "fecha": "2024-11",
+      "ipc": 7491.43,
+      "var_mensual": 2.43,
+      "var_interanual": 166.03
+    },
+    {
+      "fecha": "2024-12",
+      "ipc": 7694.01,
+      "var_mensual": 2.7,
+      "var_interanual": 117.76
+    },
+    {
+      "fecha": "2025-01",
+      "ipc": 7864.13,
+      "var_mensual": 2.21,
+      "var_interanual": 84.54
+    },
+    {
+      "fecha": "2025-02",
+      "ipc": 8052.99,
+      "var_mensual": 2.4,
+      "var_interanual": 66.87
+    },
+    {
+      "fecha": "2025-03",
+      "ipc": 8353.32,
+      "var_mensual": 3.73,
+      "var_interanual": 55.93
+    },
+    {
+      "fecha": "2025-04",
+      "ipc": 8585.61,
+      "var_mensual": 2.78,
+      "var_interanual": 47.26
+    },
+    {
+      "fecha": "2025-05",
+      "ipc": 8714.49,
+      "var_mensual": 1.5,
+      "var_interanual": 43.48
+    },
+    {
+      "fecha": "2025-06",
+      "ipc": 8855.57,
+      "var_mensual": 1.62,
+      "var_interanual": 39.42
+    },
+    {
+      "fecha": "2025-07",
+      "ipc": 9023.97,
+      "var_mensual": 1.9,
+      "var_interanual": 36.57
+    },
+    {
+      "fecha": "2025-08",
+      "ipc": 9193.24,
+      "var_mensual": 1.88,
+      "var_interanual": 33.56
+    },
+    {
+      "fecha": "2025-09",
+      "ipc": 9384.09,
+      "var_mensual": 2.08,
+      "var_interanual": 31.76
+    },
+    {
+      "fecha": "2025-10",
+      "ipc": 9603.86,
+      "var_mensual": 2.34,
+      "var_interanual": 31.31
+    },
+    {
+      "fecha": "2025-11",
+      "ipc": 9841.36,
+      "var_mensual": 2.47,
+      "var_interanual": 31.37
+    },
+    {
+      "fecha": "2025-12",
+      "ipc": 10121.37,
+      "var_mensual": 2.85,
+      "var_interanual": 31.55
+    },
+    {
+      "fecha": "2026-01",
+      "ipc": 10413.03,
+      "var_mensual": 2.88,
+      "var_interanual": 32.41
+    },
+    {
+      "fecha": "2026-02",
+      "ipc": 10714.63,
+      "var_mensual": 2.9,
+      "var_interanual": 33.05
+    },
+    {
+      "fecha": "2026-03",
+      "ipc": 11077.06,
+      "var_mensual": 3.38,
+      "var_interanual": 32.61
+    }
+  ]
+}
