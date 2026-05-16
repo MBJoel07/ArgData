@@ -90,6 +90,20 @@ export default function DolarChart() {
         </LineChart>
       </ResponsiveContainer>
 
+        <div className={styles.metricas}>
+        {[
+            { label: "Máximo", val: `$${Math.max(...registros.map(d => d.oficial_minorista)).toLocaleString("es-AR")}` },
+            { label: "Mínimo", val: `$${Math.min(...registros.map(d => d.oficial_minorista)).toLocaleString("es-AR")}` },
+            { label: "Hace 1 año", val: `$${registros[Math.max(0, registros.length - 261)]?.oficial_minorista?.toLocaleString("es-AR")}` },
+            { label: "Variación anual", val: (() => { const hoy = registros[registros.length-1]?.oficial_minorista; const anio = registros[Math.max(0,registros.length-261)]?.oficial_minorista; return `${((hoy-anio)/anio*100).toFixed(1)}%`; })() },
+        ].map(m => (
+            <div key={m.label} className={styles.metrica}>
+            <span className={styles.metricaLabel}>{m.label}</span>
+            <span className={styles.metricaVal}>{m.val}</span>
+            </div>
+        ))}
+        </div>
+
       <p className={styles.source}>Fuente: BCRA API v4.0 · últimos 3 años</p>
     </div>
   );

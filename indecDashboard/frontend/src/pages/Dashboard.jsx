@@ -84,9 +84,11 @@ export default function Dashboard() {
         </header>
 
         <div className={styles.content}>
-          {activa === "inflacion" && <InflacionChart />}
-          {activa === "dolar"     && <DolarChart />}
-          {activa === "comercio"  && <ComercioChart />}
+        <div key={activa} className={styles.fadeIn}>
+            {activa === "inflacion" && <InflacionChart />}
+            {activa === "dolar"     && <DolarChart />}
+            {activa === "comercio"  && <ComercioChart />}
+        </div>
         </div>
       </main>
 

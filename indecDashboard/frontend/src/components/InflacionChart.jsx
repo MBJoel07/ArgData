@@ -94,6 +94,20 @@ export default function InflacionChart() {
         </AreaChart>
       </ResponsiveContainer>
 
+    <div className={styles.metricas}>
+    {[
+        { label: "Máximo mensual", val: `${Math.max(...registros.map(d => d.var_mensual)).toFixed(1)}%` },
+        { label: "Mínimo mensual", val: `${Math.min(...registros.map(d => d.var_mensual)).toFixed(1)}%` },
+        { label: "Promedio mensual", val: `${(registros.reduce((a, d) => a + d.var_mensual, 0) / registros.length).toFixed(1)}%` },
+        { label: "Último interanual", val: `${registros[registros.length - 1]?.var_interanual?.toFixed(1)}%` },
+    ].map(m => (
+        <div key={m.label} className={styles.metrica}>
+        <span className={styles.metricaLabel}>{m.label}</span>
+        <span className={styles.metricaVal}>{m.val}</span>
+        </div>
+    ))}
+    </div>
+
       <p className={styles.source}>Fuente: INDEC / datos.gob.ar</p>
     </div>
   );

@@ -91,6 +91,20 @@ export default function ComercioChart() {
         </BarChart>
       </ResponsiveContainer>
 
+        <div className={styles.metricas}>
+        {[
+            { label: "Mayor superávit", val: `${Math.max(...chartData.map(d => d.balanza)).toLocaleString("es-AR")}M` },
+            { label: "Mayor déficit",   val: `${Math.min(...chartData.map(d => d.balanza)).toLocaleString("es-AR")}M` },
+            { label: "Exp. último año", val: `USD ${ultimo?.exportaciones?.toLocaleString("es-AR")}M` },
+            { label: "Imp. último año", val: `USD ${ultimo?.importaciones?.toLocaleString("es-AR")}M` },
+        ].map(m => (
+            <div key={m.label} className={styles.metrica}>
+            <span className={styles.metricaLabel}>{m.label}</span>
+            <span className={styles.metricaVal}>{m.val}</span>
+            </div>
+        ))}
+        </div>
+
       <p className={styles.source}>Fuente: Banco Mundial · 1995–2024 · frecuencia anual</p>
     </div>
   );
