@@ -1,0 +1,18 @@
+# Dependencias
+backend/node_modules/
+frontend/node_modules/
+
+# Datos generados por los scrapers (se regeneran con run_scrapers.py)
+backend/data/
+
+# Archivos de entorno
+.env
+.env.local
+
+# Build del frontend
+frontend/dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
