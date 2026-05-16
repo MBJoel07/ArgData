@@ -84,7 +84,7 @@ def exportar(df: pd.DataFrame) -> None:
             "ultima_actualizacion": datetime.now().strftime("%Y-%m-%d %H:%M"),
             "registros": len(df),
         },
-        "data": df.to_dict(orient="records"),
+        "data": df.where(pd.notnull(df), None).to_dict(orient="records"),
     }
 
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:

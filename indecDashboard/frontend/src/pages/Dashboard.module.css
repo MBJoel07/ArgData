@@ -1,0 +1,240 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  background: #0a0a0a;
+}
+
+/* ── Sidebar ─────────────────────────────────────── */
+.sidebar {
+  width: 240px;
+  min-width: 240px;
+  height: 100vh;
+  background: #0d0d0d;
+  border-right: 1px solid #1a1a1a;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.brand {
+  padding: 28px 24px 24px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.brandName {
+  display: block;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 32px;
+  letter-spacing: 0.1em;
+  color: #f97316;
+  line-height: 1;
+}
+
+.brandSub {
+  display: block;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  color: #444;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-top: 4px;
+}
+
+.nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 12px;
+  gap: 4px;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  color: #555;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.navItem:hover {
+  background: #161616;
+  color: #999;
+}
+
+.navActive {
+  background: rgba(249, 115, 22, 0.08) !important;
+  color: #f97316 !important;
+  border: 1px solid rgba(249, 115, 22, 0.15);
+}
+
+.navIcon {
+  font-size: 12px;
+  opacity: 0.7;
+  width: 16px;
+  text-align: center;
+}
+
+.navLabel { flex: 1; }
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.sidebarFooter {
+  padding: 16px 24px;
+  border-top: 1px solid #1a1a1a;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.footerText {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 15px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.footerLink {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 15px;
+  color: #f97316;
+  text-decoration: none;
+  margin-top: 6px;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.footerLink:hover { opacity: 1; }
+
+/* ── Main ────────────────────────────────────────── */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  background: #0a0a0a;
+}
+
+.pageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 32px 36px 24px;
+  border-bottom: 1px solid #141414;
+  flex-shrink: 0;
+}
+
+.pageTitle {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 36px;
+  letter-spacing: 0.06em;
+  color: #e5e5e5;
+  line-height: 1;
+}
+
+.pageSubtitle {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 15px;
+  color: #444;
+  margin-top: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.lastUpdate {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.updateLabel {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 15px;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.updateVal {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 17px;
+  color: #555;
+}
+
+.content {
+  padding: 28px 36px;
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+    overflow: auto;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-width: unset;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid #1a1a1a;
+  }
+
+  .brand {
+    padding: 20px 20px 16px;
+  }
+
+  .nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .navItem {
+    width: auto;
+    flex: 1;
+    min-width: 120px;
+    justify-content: center;
+  }
+
+  .sidebarFooter {
+    display: none;
+  }
+
+  .main {
+    overflow-y: unset;
+  }
+
+  .pageHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 20px 20px 16px;
+  }
+
+  .lastUpdate {
+    text-align: left;
+  }
+
+  .content {
+    padding: 16px 20px;
+  }
+}

@@ -1,0 +1,103 @@
+.card {
+  background: #111111;
+  border: 1px solid #1e1e1e;
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: border-color 0.2s ease;
+}
+.card:hover { border-color: #2a2a2a; }
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 22px;
+  letter-spacing: 0.08em;
+  color: #e5e5e5;
+  line-height: 1;
+}
+
+.subtitle {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  color: #555;
+  margin-top: 4px;
+}
+
+.kpi {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.kpiVal {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 24px;
+  font-weight: 500;
+  color: #f97316;
+  line-height: 1;
+}
+
+.kpiLabel {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tooltip {
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 160px;
+}
+
+.tooltipDate {
+  font-size: 11px;
+  color: #888;
+  margin-bottom: 4px;
+  border-bottom: 1px solid #2a2a2a;
+  padding-bottom: 4px;
+}
+
+.val    { color: #f97316; font-weight: 500; }
+.valDim { color: #7c3912; font-weight: 500; }
+.pos    { color: #22c55e; font-weight: 500; }
+.neg    { color: #ef4444; font-weight: 500; }
+
+.source {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  color: #333;
+  text-align: right;
+  margin-top: 4px;
+}
+
+.state {
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12px;
+  color: #555;
+  background: #111;
+  border: 1px solid #1e1e1e;
+  border-radius: 8px;
+}
+
+.stateError {
+  composes: state;
+  color: #ef4444;
+  border-color: #3a1a1a;
+}
